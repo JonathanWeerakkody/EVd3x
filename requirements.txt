@@ -1,0 +1,5 @@
+# Reference / inspection requirements for this documentation repo.
+# (Production app uses the requirements listed in DEPLOYMENT.md.)
+pandas>=2.0
+pyarrow>=14.0
+scipy>=1.10

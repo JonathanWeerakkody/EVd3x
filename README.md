@@ -1,10 +1,12 @@
 # EVd3x — Public Repository
 
-**EVd3x** is an interactive web platform for exploring extracellular-vesicle (EV) cargo — miRNAs, genes, and proteins — across biological contexts (tissues, cells, diseases, pathways, ligand-receptor signalling, and protein-protein interactions).
+**EVd3x** is an interactive web platform for exploring extracellular vesicle (EV) cargo — miRNAs, genes, and proteins — across biological contexts (tissues, cells, diseases, pathways, ligand-receptor signalling, and protein-protein interactions).
 
 Live platform: <https://evd3x.com>
 
-This repository is a **transparent reference description** of the entire EVd3x web application: backend, agent layer, data substrate, deployment, and APIs. It is intentionally a documentation/reference repo — **frontend HTML and CSS source files are not included**. Everything else needed to understand how the platform works is described here.
+Public repository: <https://github.com/JonathanWeerakkody/EVd3x>
+
+This repository is a **transparent reference description and analysis-code release** for EVd3x: backend design, agent layer, data substrate, APIs, table schemas, local analysis code, and the 17 canonical Parquet tables. It intentionally excludes manuscript files and frontend HTML/CSS source files.
 
 ---
 
@@ -16,6 +18,11 @@ What this repo contains:
 - Detailed backend route/endpoint reference (all Flask routes)
 - Agent layer description (router, analyst, tools, orchestration runtime)
 - **Per-table documentation for all 17 canonical Parquet tables** (see [`tables/`](tables/))
+- **The 17 canonical Parquet tables** in [`data/tables/`](data/tables/)
+- Machine-readable schema contract in [`schemas/canonical_tables.json`](schemas/canonical_tables.json)
+- Reusable local analysis and validation package in [`evd3x/`](evd3x/), with individual modules in [`evd3x/analysis/`](evd3x/analysis/)
+- Command-line tools for validation and manifest generation
+- Separate runnable analysis workflows in [`analyses/`](analyses/)
 - Data pipeline description (how the 17 tables are built from public sources)
 - Deployment configuration (Docker, Fly.io, environment variables)
 - Knowledge-graph SQLite layer description
@@ -25,7 +32,7 @@ What this repo contains:
 What this repo intentionally does NOT contain:
 
 - Frontend source: `templates/index.html`, `static/css/*`, the 18,000-line `static/js/app.js` bundle
-- Raw upstream database dumps (subject to upstream licences)
+- Raw upstream database dumps beyond the 17 curated canonical Parquet tables
 - Secrets, deployment credentials, API keys
 - Paper / manuscript text and figures
 
@@ -45,10 +52,18 @@ github_repo/
 ├── DATA_PIPELINE.md           # Build/refresh recipes for each table
 ├── KNOWLEDGE_GRAPH.md         # SQLite KG construction + schema
 ├── ANALYSIS_MODULES.md        # Scientific analysis algorithms
+├── ANALYSIS_CODE.md           # Installable local package and CLI usage
+├── UPLOAD_GUIDE.md            # Table upload / release guidance
 ├── CACHING.md                 # LRU table cache + Flask-Caching
 ├── DEPLOYMENT.md              # Docker, Fly.io, gunicorn, env vars
 ├── CONFIG.md                  # Runtime flags, feature toggles
 ├── TABLE_MANIFEST.md          # Index of the 17 tables → per-table docs
+├── pyproject.toml             # Installable Python package metadata
+├── evd3x/                     # Table IO, validation, CLI, and split analysis modules
+├── schemas/                   # Machine-readable table schema contract
+├── examples/                  # Minimal local analysis example
+├── analyses/                  # One runnable script per analysis workflow
+├── tests/                     # Package smoke tests
 ├── tables/                    # 17 detailed per-table descriptions
 │   ├── 01_miRNAs.md
 │   ├── 02_genes.md
@@ -73,13 +88,80 @@ github_repo/
 │   ├── license_and_terms.md
 │   └── repository_map.md
 ├── data/
-│   └── data_source_inventory.json   # Machine-readable upstream-source inventory
+│   ├── README.md
+│   ├── data_source_inventory.json   # Machine-readable upstream-source inventory
+│   ├── local_table_manifest.tsv     # Validation manifest for included Parquets
+│   └── tables/                      # The 17 canonical Parquet files
 ├── scripts/
 │   ├── evd3x_table_recipes.py       # How each canonical table is built
 │   └── evd3x_analysis_modules.py    # Reference scientific algorithms
 ├── requirements.txt
 └── .gitignore
 ```
+
+---
+
+## Quick start
+
+Install the lightweight reference package:
+
+```bash
+pip install -e .
+```
+
+List and validate the included canonical tables:
+
+```bash
+evd3x list-tables
+evd3x validate --tables-dir data/tables
+evd3x manifest --tables-dir data/tables --out data/local_table_manifest.tsv
+```
+
+Run a small local analysis example:
+
+```bash
+python examples/analysis_quickstart.py
+```
+
+The 17 Parquet files are included under `data/tables/` with validated column names and row counts. The schema contract lives in `schemas/canonical_tables.json`.
+
+## Analysis module code
+
+The reference analysis implementation is split into individual modules under `evd3x/analysis/`:
+
+| Module | Main use |
+|---|---|
+| `pathway.py` | pathway enrichment and FDR correction |
+| `ev_evidence.py` | EV cargo filters, joins, summaries, and scores |
+| `mirna_targets.py` | target expansion and experimental versus predicted labels |
+| `disease.py` | disease grouping and disease context |
+| `cell_specificity.py` | cell context z scoring and ranking |
+| `ligand_receptor.py` | LR matching and cell to cell communication |
+| `ppi.py` | STRING filtering and neighbor expansion |
+| `bridge.py` | hypothesis bridge scoring |
+| `network.py` | simple node and edge helpers |
+| `reverse.py` | reverse disease, EV evidence, and communication workflows |
+
+The package root keeps compatibility exports, so `from evd3x.analysis import pathway_enrichment` still works.
+
+## Runnable analyses
+
+The `analyses/` folder contains one script per available analysis:
+
+| Script | Analysis |
+|---|---|
+| `01_ev_evidence.py` | EV cargo evidence lookup and scoring |
+| `02_pathway_enrichment.py` | pathway enrichment |
+| `03_mirna_targets.py` | miRNA targets and upstream miRNA lookup |
+| `04_disease_context.py` | disease query and collective disease support |
+| `05_cell_specificity.py` | cell specificity ranking |
+| `06_ligand_receptor.py` | ligand receptor matching and communication |
+| `07_ppi_network.py` | STRING PPI edge filtering and neighbor expansion |
+| `08_bridge_candidates.py` | miRNA target bridge candidates |
+| `09_reverse_workflows.py` | reverse disease, evidence, and communication workflows |
+| `10_network_records.py` | simple Cytoscape style node and edge records |
+
+See [analyses/README.md](analyses/README.md) for commands and required tables.
 
 ---
 
@@ -144,7 +226,7 @@ Full reference: [API_REFERENCE.md](API_REFERENCE.md).
 
 ```bibtex
 @misc{evd3x,
-  title        = {EVd3x: an interactive platform for extracellular-vesicle cargo analysis},
+  title        = {EVd3x: A provenance-resolved multi-omic platform for mapping extracellular vesicle cargo and communication},
   author       = {Weerakkody, Jonathan S. and Ait Ouares, Karima},
   howpublished = {\url{https://evd3x.com}}
 }

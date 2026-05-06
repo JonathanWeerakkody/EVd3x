@@ -1,0 +1,1266 @@
+{
+  "schema_version": "2026-05-06",
+  "description": "Machine readable schema contract for the 17 canonical EVd3x Parquet tables.",
+  "table_count": 17,
+  "tables": [
+    {
+      "number": 1,
+      "dataset_id": "miRNAs",
+      "parquet_file": "miRNAs.parquet",
+      "expected_rows": 2656,
+      "expected_columns": 9,
+      "primary_or_join_keys": [
+        "miRBase_ID"
+      ],
+      "upstream_sources": [
+        "miRBase"
+      ],
+      "where_used": [
+        "/api/pathway",
+        "/api/details",
+        "miRNA annotation"
+      ],
+      "columns": [
+        {
+          "name": "miRBase_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "miRNA_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description_Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description_Updated_At",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Sequence",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Sequence_Length",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "Precursor_IDs",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Precursor_Accessions",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "dataset_id": "genes",
+      "parquet_file": "genes.parquet",
+      "expected_rows": 21763,
+      "expected_columns": 13,
+      "primary_or_join_keys": [
+        "Gene_ID",
+        "Gene_Symbol"
+      ],
+      "upstream_sources": [
+        "Ensembl BioMart",
+        "UniProt"
+      ],
+      "where_used": [
+        "/api/pathway",
+        "/api/details",
+        "Identifier linking"
+      ],
+      "columns": [
+        {
+          "name": "Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Full_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description_Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description_Updated_At",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "NCBI_Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Synonyms",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Chromosomes",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Biotype",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Transcript_Count",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Protein_Count",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Genomic_Range",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "dataset_id": "proteins",
+      "parquet_file": "proteins.parquet",
+      "expected_rows": 19343,
+      "expected_columns": 14,
+      "primary_or_join_keys": [
+        "Corresponding_Gene_ID",
+        "Protein_ID"
+      ],
+      "upstream_sources": [
+        "Ensembl BioMart",
+        "UniProt"
+      ],
+      "where_used": [
+        "/api/pathway",
+        "/api/details",
+        "Protein mapping"
+      ],
+      "columns": [
+        {
+          "name": "Protein_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Protein_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Corresponding_Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description_Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Description_Updated_At",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "UniProt_Entry_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Function_Summary",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Sequence",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Sequence_Length",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "Protein_Mass",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Review_Status",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Names",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Corresponding_Gene_Symbol",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "dataset_id": "miRNA_targets_scored",
+      "parquet_file": "miRNA_targets_scored.parquet",
+      "expected_rows": 2639746,
+      "expected_columns": 4,
+      "primary_or_join_keys": [
+        "Gene_ID",
+        "miRNA_ID"
+      ],
+      "upstream_sources": [
+        "TarBase",
+        "TargetScan",
+        "miRTarBase"
+      ],
+      "where_used": [
+        "/api/pathway",
+        "/api/details",
+        "Pathway inference",
+        "Network expansion"
+      ],
+      "columns": [
+        {
+          "name": "miRNA_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Confidence_Score",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Source_Database",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "dataset_id": "gene_pathways",
+      "parquet_file": "gene_pathways.parquet",
+      "expected_rows": 404758,
+      "expected_columns": 5,
+      "primary_or_join_keys": [
+        "Gene_ID",
+        "Pathway_Name"
+      ],
+      "upstream_sources": [
+        "Gene Ontology",
+        "KEGG",
+        "Reactome",
+        "WikiPathways"
+      ],
+      "where_used": [
+        "/api/pathway_enrichment",
+        "Pathway Analysis tab"
+      ],
+      "columns": [
+        {
+          "name": "Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Pathway_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Pathway_Category",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Pathway_Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Pathway_Description",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "dataset_id": "ev_evidence",
+      "parquet_file": "ev_evidence.parquet",
+      "expected_rows": 234090,
+      "expected_columns": 8,
+      "primary_or_join_keys": [
+        "PubMed_ID"
+      ],
+      "upstream_sources": [
+        "EV-Track",
+        "ExoCarta",
+        "SVAtlas",
+        "Vesiclepedia"
+      ],
+      "where_used": [
+        "/api/details",
+        "EV Evidence tab",
+        "Landing metrics"
+      ],
+      "columns": [
+        {
+          "name": "Molecule_Standard_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Molecule_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PubMed_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Source_Database",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Sample_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Isolation_Method",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Detection_Method",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Original_Evidence_ID",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "dataset_id": "publication_details",
+      "parquet_file": "publication_details.parquet",
+      "expected_rows": 3350,
+      "expected_columns": 9,
+      "primary_or_join_keys": [
+        "PubMed_ID"
+      ],
+      "upstream_sources": [
+        "EV-Track"
+      ],
+      "where_used": [
+        "/api/details",
+        "EV Evidence publication details"
+      ],
+      "columns": [
+        {
+          "name": "PubMed_ID",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "EV_Track_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "EV_Track_Score_Percent",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "Isolation_Protocols",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Sample_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "EV_Cell_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "First_Author",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Year",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Title",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "dataset_id": "gene_expression",
+      "parquet_file": "gene_expression.parquet",
+      "expected_rows": 2479776,
+      "expected_columns": 11,
+      "primary_or_join_keys": [
+        "Gene_ID"
+      ],
+      "upstream_sources": [
+        "Human Protein Atlas",
+        "RNALocate"
+      ],
+      "where_used": [
+        "/api/details",
+        "Collective Expression"
+      ],
+      "columns": [
+        {
+          "name": "Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Localization_System",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Localization_Specific",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Source_Database",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Evidence_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Normalized_Score",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Protein_Score_Normalized",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Protein_Level",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "RNA_TPM",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "RNALocate_Score",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Tissue_Raw",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "dataset_id": "miRNA_expression",
+      "parquet_file": "miRNA_expression.parquet",
+      "expected_rows": 291427,
+      "expected_columns": 8,
+      "primary_or_join_keys": [
+        "miRBase_ID"
+      ],
+      "upstream_sources": [
+        "RNALocate",
+        "miRNA-atlas",
+        "mirMine"
+      ],
+      "where_used": [
+        "/api/details",
+        "Collective Expression"
+      ],
+      "columns": [
+        {
+          "name": "miRBase_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Localization_System",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Localization_Specific",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Expression_Value",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Expression_Level",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Normalized_Score_0_1",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Source_Database",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Evidence_Type",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "dataset_id": "cell_specificity_unified",
+      "parquet_file": "cell_specificity_unified.parquet",
+      "expected_rows": 1587444,
+      "expected_columns": 8,
+      "primary_or_join_keys": [
+        "Gene_ID",
+        "Gene_Symbol"
+      ],
+      "upstream_sources": [
+        "CellMarker",
+        "Human Protein Atlas",
+        "PanglaoDB"
+      ],
+      "where_used": [
+        "/api/cell_specificity",
+        "/api/cell_communication_v2"
+      ],
+      "columns": [
+        {
+          "name": "Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Cell_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "System",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Expression_Value",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Expression_Level",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Is_Marker",
+          "type": "bool",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "dataset_id": "ligand_receptor_pairs_full",
+      "parquet_file": "ligand_receptor_pairs_full.parquet",
+      "expected_rows": 25779,
+      "expected_columns": 7,
+      "primary_or_join_keys": [],
+      "upstream_sources": [
+        "CellPhoneDB",
+        "CellTalkDB",
+        "Cellinker",
+        "OmniPath Intercell",
+        "Reactome LRdb"
+      ],
+      "where_used": [
+        "/api/cell_communication_v2",
+        "/api/lr_analysis"
+      ],
+      "columns": [
+        {
+          "name": "ligand_gene_symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "receptor_gene_symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "is_directed",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "is_stimulation",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "is_inhibition",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "sources",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "references",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "dataset_id": "gene_annotations",
+      "parquet_file": "gene_annotations.parquet",
+      "expected_rows": 19424,
+      "expected_columns": 3,
+      "primary_or_join_keys": [],
+      "upstream_sources": [
+        "UniProt"
+      ],
+      "where_used": [
+        "/api/details",
+        "Summary EV tags"
+      ],
+      "columns": [
+        {
+          "name": "gene_symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "is_secreted",
+          "type": "bool",
+          "nullable": true
+        },
+        {
+          "name": "is_membrane",
+          "type": "bool",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "dataset_id": "subcellular_location",
+      "parquet_file": "subcellular_location.parquet",
+      "expected_rows": 13534,
+      "expected_columns": 14,
+      "primary_or_join_keys": [],
+      "upstream_sources": [
+        "Human Protein Atlas"
+      ],
+      "where_used": [
+        "/api/details",
+        "Subcellular tab"
+      ],
+      "columns": [
+        {
+          "name": "gene",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "gene_name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reliability",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "main_location",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "additional_location",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "extracellular_location",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "enhanced",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "supported",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "approved",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "uncertain",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "single-cell_variation_intensity",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "single-cell_variation_spatial",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "cell_cycle_dependency",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "go_id",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "dataset_id": "gene_disease_associations",
+      "parquet_file": "gene_disease_associations.parquet",
+      "expected_rows": 501157,
+      "expected_columns": 16,
+      "primary_or_join_keys": [
+        "Disease_ID",
+        "Gene_ID",
+        "Gene_Symbol"
+      ],
+      "upstream_sources": [
+        "DisGeNET"
+      ],
+      "where_used": [
+        "/api/collective_disease_analysis",
+        "/api/details"
+      ],
+      "columns": [
+        {
+          "name": "Gene_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Disease_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Disease_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Score",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Association_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Evidence_Level",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Publication_Year",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Publication_ID",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Publication_URL",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "MeSH_Disease_Classes",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Disease_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_DSI",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Gene_DPI",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Supporting_Sentence",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "dataset_id": "mirna_disease_associations",
+      "parquet_file": "mirna_disease_associations.parquet",
+      "expected_rows": 145,
+      "expected_columns": 17,
+      "primary_or_join_keys": [
+        "Disease_ID",
+        "Gene_Symbol",
+        "miRBase_ID"
+      ],
+      "upstream_sources": [
+        "DisGeNET"
+      ],
+      "where_used": [
+        "/api/collective_disease_analysis",
+        "/api/details"
+      ],
+      "columns": [
+        {
+          "name": "miRNA_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "miRBase_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_Symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Disease_ID",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Disease_Name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Score",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Association_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Evidence_Level",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Publication_Year",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Publication_ID",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Publication_URL",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "MeSH_Disease_Classes",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Disease_Type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Gene_DSI",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Gene_DPI",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "Supporting_Sentence",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "dataset_id": "molecule_summary_data",
+      "parquet_file": "molecule_summary_data.parquet",
+      "expected_rows": 43762,
+      "expected_columns": 26,
+      "primary_or_join_keys": [],
+      "upstream_sources": [
+        "STRING",
+        "UniProt",
+        "miRBase"
+      ],
+      "where_used": [
+        "/api/details",
+        "Node Summary"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ensp_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "description_source",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "description_updated_at",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "ncbi_gene_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "gene_synonyms",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "chromosomes",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "gene_biotype",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "transcript_count",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "protein_count",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "genomic_range",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "function_summary",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "sequence",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "sequence_length",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "protein_mass",
+          "type": "double",
+          "nullable": true
+        },
+        {
+          "name": "uniprot_entry_name",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "reviewed_status",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "related_gene_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "related_gene_symbol",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "precursor_ids",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "precursor_accessions",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "mature_arm",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "seed_sequence",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "dataset_id": "string_interactions",
+      "parquet_file": "string_interactions.parquet",
+      "expected_rows": 13715404,
+      "expected_columns": 10,
+      "primary_or_join_keys": [],
+      "upstream_sources": [
+        "STRING"
+      ],
+      "where_used": [
+        "/api/ppi_expansion",
+        "Protein network expansion"
+      ],
+      "columns": [
+        {
+          "name": "protein1",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "protein2",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "neighborhood",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "fusion",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "cooccurence",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "coexpression",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "experimental",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "database",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "textmining",
+          "type": "int64",
+          "nullable": true
+        },
+        {
+          "name": "combined_score",
+          "type": "int64",
+          "nullable": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Analysis Modules — Quick Reference
 
-This is a compact reference. The full description, with formulas and endpoint mappings, is in [`ANALYSIS_MODULES.md`](../ANALYSIS_MODULES.md). The script `scripts/evd3x_analysis_modules.py` contains compact, standalone implementations.
+This is a compact reference. The full description, with formulas and endpoint mappings, is in [`ANALYSIS_MODULES.md`](../ANALYSIS_MODULES.md). The installable code is split by module under `evd3x/analysis/`. The older script `scripts/evd3x_analysis_modules.py` remains as a compact standalone reference.
 
 ## EV evidence
 
@@ -29,3 +29,19 @@ Filters STRING interactions by `combined_score`, using 700 as the high-confidenc
 ## Bridge evidence
 
 Combines evidence count, source breadth, direct overlap, and PPI support into a hypothesis-generation score.
+
+
+## Code layout
+
+| Module | Purpose |
+|---|---|
+| `evd3x.analysis.pathway` | Hypergeometric enrichment and FDR correction |
+| `evd3x.analysis.ev_evidence` | EV evidence filters, publication joins, summaries, and scores |
+| `evd3x.analysis.mirna_targets` | miRNA target expansion, target support summaries, source labels |
+| `evd3x.analysis.disease` | Disease grouping, disease context, collective disease summaries |
+| `evd3x.analysis.cell_specificity` | Cell rows, z scores, marker bonus, ranked cell contexts |
+| `evd3x.analysis.ligand_receptor` | LR matching and cell to cell communication scoring |
+| `evd3x.analysis.ppi` | STRING filtering, seed edge retrieval, PPI neighbor expansion |
+| `evd3x.analysis.bridge` | Transparent bridge scoring for hypothesis generation |
+| `evd3x.analysis.network` | Simple node, edge, and Cytoscape record helpers |
+| `evd3x.analysis.reverse` | Reverse disease, EV evidence context, and communication workflows |

@@ -1,0 +1,18 @@
+dataset_id	parquet_file	path	exists	row_count	expected_rows	missing_columns	extra_columns	status	upstream_sources	where_used
+miRNAs	miRNAs.parquet	data/tables/miRNAs.parquet	True	2656	2656			ok	miRBase	/api/pathway;/api/details;miRNA annotation
+genes	genes.parquet	data/tables/genes.parquet	True	21763	21763			ok	Ensembl BioMart;UniProt	/api/pathway;/api/details;Identifier linking
+proteins	proteins.parquet	data/tables/proteins.parquet	True	19343	19343			ok	Ensembl BioMart;UniProt	/api/pathway;/api/details;Protein mapping
+miRNA_targets_scored	miRNA_targets_scored.parquet	data/tables/miRNA_targets_scored.parquet	True	2639746	2639746			ok	TarBase;TargetScan;miRTarBase	/api/pathway;/api/details;Pathway inference;Network expansion
+gene_pathways	gene_pathways.parquet	data/tables/gene_pathways.parquet	True	404758	404758			ok	Gene Ontology;KEGG;Reactome;WikiPathways	/api/pathway_enrichment;Pathway Analysis tab
+ev_evidence	ev_evidence.parquet	data/tables/ev_evidence.parquet	True	234090	234090			ok	EV-Track;ExoCarta;SVAtlas;Vesiclepedia	/api/details;EV Evidence tab;Landing metrics
+publication_details	publication_details.parquet	data/tables/publication_details.parquet	True	3350	3350			ok	EV-Track	/api/details;EV Evidence publication details
+gene_expression	gene_expression.parquet	data/tables/gene_expression.parquet	True	2479776	2479776			ok	Human Protein Atlas;RNALocate	/api/details;Collective Expression
+miRNA_expression	miRNA_expression.parquet	data/tables/miRNA_expression.parquet	True	291427	291427			ok	RNALocate;miRNA-atlas;mirMine	/api/details;Collective Expression
+cell_specificity_unified	cell_specificity_unified.parquet	data/tables/cell_specificity_unified.parquet	True	1587444	1587444			ok	CellMarker;Human Protein Atlas;PanglaoDB	/api/cell_specificity;/api/cell_communication_v2
+ligand_receptor_pairs_full	ligand_receptor_pairs_full.parquet	data/tables/ligand_receptor_pairs_full.parquet	True	25779	25779			ok	CellPhoneDB;CellTalkDB;Cellinker;OmniPath Intercell;Reactome LRdb	/api/cell_communication_v2;/api/lr_analysis
+gene_annotations	gene_annotations.parquet	data/tables/gene_annotations.parquet	True	19424	19424			ok	UniProt	/api/details;Summary EV tags
+subcellular_location	subcellular_location.parquet	data/tables/subcellular_location.parquet	True	13534	13534			ok	Human Protein Atlas	/api/details;Subcellular tab
+gene_disease_associations	gene_disease_associations.parquet	data/tables/gene_disease_associations.parquet	True	501157	501157			ok	DisGeNET	/api/collective_disease_analysis;/api/details
+mirna_disease_associations	mirna_disease_associations.parquet	data/tables/mirna_disease_associations.parquet	True	145	145			ok	DisGeNET	/api/collective_disease_analysis;/api/details
+molecule_summary_data	molecule_summary_data.parquet	data/tables/molecule_summary_data.parquet	True	43762	43762			ok	STRING;UniProt;miRBase	/api/details;Node Summary
+string_interactions	string_interactions.parquet	data/tables/string_interactions.parquet	True	13715404	13715404			ok	STRING	/api/ppi_expansion;Protein network expansion

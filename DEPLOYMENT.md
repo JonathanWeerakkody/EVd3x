@@ -1,6 +1,6 @@
 # Deployment
 
-EVd3x is deployed as a single Docker container on Fly.io.
+The live site runs on Hetzner. Nginx serves HTTPS and proxies requests to one Gunicorn worker with four threads. The Docker and Fly.io configuration below is retained as a deployment example.
 
 ---
 

@@ -12,6 +12,8 @@ EV cargo evidence: every row asserts that a given molecule (miRNA, gene/mRNA, or
 | Composite key | (`Molecule_Standard_ID`, `PubMed_ID`, `Source_Database`, `Original_Evidence_ID`) |
 | Upstream sources | ExoCarta, Vesiclepedia, SVAtlas, EV-TRACK |
 
+The archived table records reported detection. The current evidence view retains source species and particle labels when they can be linked by study and sample context. Species-ambiguous rows are marked and remain distinct from rows with human metadata.
+
 ## Schema
 
 | Column | Type | Description |

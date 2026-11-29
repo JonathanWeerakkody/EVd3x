@@ -18,16 +18,12 @@ Scored miRNA→gene target interactions. The largest "edge" table in the network
 |---|---|---|
 | `miRNA_ID` | string | miRBase mature accession (links to `miRNAs.miRBase_ID`). |
 | `Gene_ID` | string | Ensembl gene ID (links to `genes.Gene_ID`). |
-| `Confidence_Score` | double | Per-source normalised confidence in [0, 1]. |
-| `Source_Database` | string | One of `miRTarBase`, `TarBase`, `TargetScan`. |
+| `Confidence_Score` | double | Consolidated review score on the 0–10 scale. |
+| `Source_Database` | string | `Scored` in this consolidated snapshot. |
 
 ## Scoring conventions
 
-- **miRTarBase** — score derived from "strong" vs "weak" experimental evidence flags; strong = 1.0, weak ≈ 0.5, predicted ≈ 0.2.
-- **TarBase** — uses the curated direct-evidence flag; CLIP / luciferase reporter → 1.0, indirect → ≈0.3.
-- **TargetScan** — uses `context++ score` rescaled into [0, 1]; high context++ → high confidence.
-
-When the same (miRNA, gene) pair appears in multiple sources, the platform takes the **maximum** Confidence_Score for display and the **union** of `Source_Database` values for evidence panels.
+The processor combines assay annotations from miRTarBase and DIANA-TarBase with eligible TargetScan seed-match and conservation information. Example terms include 4 points for a luciferase reporter assay, 3 for CLIP, and 2.5 for Western blot or pSILAC. The result is capped at 10. The canonical table stores one consolidated score per pair. Its `Scored` tag refers to the combined processing, and assay-level evidence comes from the upstream inputs. The 0–1 expression normalization is a separate quantity.
 
 ## Where it is used
 
@@ -38,9 +34,8 @@ When the same (miRNA, gene) pair appears in multiple sources, the platform takes
 
 ## Filters used at runtime
 
-- `Confidence_Score >= 0.7` is the default UI threshold (configurable).
-- `Source_Database IN (...)` lets the user restrict to a single source.
-- `LIMIT` is applied after sorting by `Confidence_Score DESC`.
+- Any target confidence threshold uses the 0–10 scale.
+- Per-source evidence review requires the upstream records and their annotations.
 
 ## Joins
 
@@ -49,5 +44,5 @@ When the same (miRNA, gene) pair appears in multiple sources, the platform takes
 
 ## Notes
 
-- Despite 2.6 M rows, the file is only 5.56 MB because the values are highly compressible (string IDs, three source labels). Column pruning + predicate pushdown make queries fast even without an explicit index.
-- This is one of the LRU-cache hot tables (almost always resident in RAM at runtime).
+- Despite 2.6 M rows, the file is only 5.56 MB because the values are highly compressible (string IDs and a consolidated source label). Column pruning + predicate pushdown make queries fast even without an explicit index.
+- The web app uses filtered scans for this table.

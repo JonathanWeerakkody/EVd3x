@@ -1,5 +1,7 @@
 # Table 11 — `ligand_receptor_pairs_full.parquet`
 
+The 25,779-pair manuscript snapshot contains imported candidate interactions. Its role columns reflect the original source/target mapping. The current communication view uses a conservative subset of CellPhoneDB single-protein ligand-to-receptor entries with compatible partner roles. In the audit, 593 archived pairs overlapped the 670-entry current view. Protein associations and substrate-processing records remain available in the archived evidence for review.
+
 Curated ligand-receptor (LR) interaction pairs. Drives the **Ligand-Receptor** and **Cell Communication** tabs.
 
 ## Quick stats
@@ -47,5 +49,5 @@ where `z_*` are z-scores from `cell_specificity_unified`, `source_count_weight` 
 
 ## Notes
 
-- The five upstream LR resources have substantial overlap; multi-source pairs (≥3 databases) are treated as higher-confidence in scoring.
+- The five upstream LR resources have substantial overlap; source multiplicity describes catalogue coverage and may include the same publication in several sources.
 - The direction flags can be ambiguous when sources disagree; `is_stimulation` and `is_inhibition` can both be false (unknown direction) but never both true.

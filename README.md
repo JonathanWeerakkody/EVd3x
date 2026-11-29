@@ -2,6 +2,8 @@
 
 **EVd3x** is an interactive web platform for exploring extracellular vesicle (EV) cargo — miRNAs, genes, and proteins — across biological contexts (tissues, cells, diseases, pathways, ligand-receptor signalling, and protein-protein interactions).
 
+The manuscript snapshot harmonizes **28 upstream public resources** into **17 analysis tables**. Current site counters reflect the active evidence views. See [the resource registry](docs/upstream_resources.json) for the 28 upstream entries.
+
 Live platform: <https://evd3x.com>
 
 Public repository: <https://github.com/JonathanWeerakkody/EVd3x>
@@ -178,7 +180,7 @@ See [analyses/README.md](analyses/README.md) for commands and required tables.
 | Agent — router | Gemma3 / Qwen2.5-1.5B via Ollama, deterministic JSON intent router |
 | Agent — analyst | Local LLM (Ollama) for grounded plain-English explanations |
 | Agent — fine-tuned | QLoRA on Qwen2.5-1.5B-Instruct, GGUF exports (f16, q4_k_m) |
-| Deploy | Docker → Fly.io (`evdex-app`, `iad` region) |
+| Hosted app | Hetzner, with Nginx proxying a Gunicorn service |
 
 ---
 
@@ -196,7 +198,7 @@ See [analyses/README.md](analyses/README.md) for commands and required tables.
 | 8 | [gene_expression](tables/08_gene_expression.md) | 2,479,776 | 11 | 5.98 MB | Gene tissue/localization expression |
 | 9 | [miRNA_expression](tables/09_miRNA_expression.md) | 291,427 | 8 | 4.00 MB | miRNA tissue/localization expression |
 | 10 | [cell_specificity_unified](tables/10_cell_specificity_unified.md) | 1,587,444 | 8 | 3.60 MB | Cell-type marker + expression evidence |
-| 11 | [ligand_receptor_pairs_full](tables/11_ligand_receptor_pairs_full.md) | 25,779 | 7 | 1.34 MB | Curated ligand-receptor interactions |
+| 11 | [ligand_receptor_pairs_full](tables/11_ligand_receptor_pairs_full.md) | 25,779 | 7 | 1.34 MB | Archived interaction candidates with imported roles |
 | 12 | [gene_annotations](tables/12_gene_annotations.md) | 19,424 | 3 | 0.16 MB | Secreted / membrane flags |
 | 13 | [subcellular_location](tables/13_subcellular_location.md) | 13,534 | 14 | 0.35 MB | HPA subcellular localisation |
 | 14 | [gene_disease_associations](tables/14_gene_disease_associations.md) | 501,157 | 16 | 27.18 MB | Gene-disease evidence (DisGeNET) |

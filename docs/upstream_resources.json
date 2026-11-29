@@ -1,0 +1,142 @@
+[
+  {
+    "name": "CellMarker",
+    "role": "cell marker and specificity evidence",
+    "citation_key": "cellmarker2019"
+  },
+  {
+    "name": "CellPhoneDB",
+    "role": "curated ligand-receptor interactions",
+    "citation_key": "cellphonedb2018"
+  },
+  {
+    "name": "CellTalkDB",
+    "role": "curated ligand-receptor interactions",
+    "citation_key": "celltalkdb2021"
+  },
+  {
+    "name": "Cellinker",
+    "role": "curated ligand-receptor interactions",
+    "citation_key": "cellinker2020"
+  },
+  {
+    "name": "DisGeNET",
+    "role": "gene and miRNA disease associations",
+    "citation_key": "disgenet2020"
+  },
+  {
+    "name": "EV-Track",
+    "role": "EV study provenance and method metadata",
+    "citation_key": "evtrack2017"
+  },
+  {
+    "name": "Ensembl BioMart",
+    "role": "canonical gene identifiers and cross-references",
+    "citation_key": "ensembl2024"
+  },
+  {
+    "name": "ExoCarta",
+    "role": "EV cargo evidence",
+    "citation_key": "exocarta2012"
+  },
+  {
+    "name": "Gene Ontology",
+    "role": "pathway and ontology membership",
+    "citation_key": "go2023"
+  },
+  {
+    "name": "Human Protein Atlas",
+    "role": "tissue",
+    "citation_key": "hpa2015"
+  },
+  {
+    "name": "KEGG",
+    "role": "pathway membership and biological process context",
+    "citation_key": "kegg2000"
+  },
+  {
+    "name": "OmniPath Intercell",
+    "role": "intercellular communication resource layer",
+    "citation_key": "omnipath2021"
+  },
+  {
+    "name": "PanglaoDB",
+    "role": "single-cell marker support",
+    "citation_key": "panglaodb2019"
+  },
+  {
+    "name": "RNALocate",
+    "role": "RNA localization evidence",
+    "citation_key": "rnalocate2022"
+  },
+  {
+    "name": "RNAcentral",
+    "role": "non-coding RNA cross-reference support",
+    "citation_key": "rnacentral2021"
+  },
+  {
+    "name": "Reactome",
+    "role": "curated pathway membership",
+    "citation_key": "reactome2024"
+  },
+  {
+    "name": "Reactome LRdb",
+    "role": "Reactome-derived ligand-receptor relationships",
+    "citation_key": "reactome2024"
+  },
+  {
+    "name": "STRING",
+    "role": "protein-protein interaction network",
+    "citation_key": "string2023"
+  },
+  {
+    "name": "SVAtlas",
+    "role": "small-vesicle RNA cargo evidence",
+    "citation_key": "svatlas2025"
+  },
+  {
+    "name": "TarBase",
+    "role": "experimentally supported miRNA target evidence",
+    "citation_key": "tarbase2020"
+  },
+  {
+    "name": "TargetScan",
+    "role": "predicted miRNA target evidence",
+    "citation_key": "targetscan2015"
+  },
+  {
+    "name": "UniProt",
+    "role": "protein identifiers",
+    "citation_key": "uniprot2023"
+  },
+  {
+    "name": "Vesiclepedia",
+    "role": "EV cargo evidence",
+    "citation_key": "vesiclepedia2019"
+  },
+  {
+    "name": "WikiPathways",
+    "role": "community-curated pathway membership",
+    "citation_key": "wikipathways2024"
+  },
+  {
+    "name": "miRBase",
+    "role": "canonical mature miRNA identifiers",
+    "citation_key": "mirbase2014"
+  },
+  {
+    "name": "miRNA-atlas",
+    "role": "miRNA tissue expression context",
+    "citation_key": "mirnaatlas2020"
+  },
+  {
+    "name": "miRTarBase",
+    "role": "experimentally validated miRNA target evidence",
+    "citation_key": "mirtarbase2022"
+  },
+  {
+    "name": "mirMine",
+    "role": "miRNA expression context",
+    "citation_key": "mirmine2017"
+  }
+]

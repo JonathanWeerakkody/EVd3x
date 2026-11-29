@@ -38,3 +38,7 @@ git add .gitattributes data/tables/*.parquet
 ## Licensing note
 
 The files are curated EVd3x tables derived from public resources. Review `docs/license_and_terms.md` before mirroring, redistributing, or using the data commercially.
+
+## Review a full cargo list
+
+Run `python scripts/batch_ev_review.py PATH_TO_TABLES input.csv output_dir` with a CSV column named `identifier`. The script reports matching canonical accessions, reported evidence rows and distinct PubMed IDs for each submitted input row. It preserves unmatched inputs. To inspect the archived table, pass `--evidence-file ev_evidence.parquet`. The current human-query review table is `ev_evidence_review.parquet`. Use the output to select up to 25 inputs for an interactive graph.

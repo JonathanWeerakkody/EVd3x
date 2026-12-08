@@ -1,0 +1,20 @@
+{
+ "pathway_rows": {
+  "case": 2218,
+  "random_median": 658.0,
+  "random_max": 1235,
+  "share_of_random_sets_below_case": 1.0
+ },
+ "disease_rows": {
+  "case": 4472,
+  "random_median": 951.5,
+  "random_max": 7081,
+  "share_of_random_sets_below_case": 0.98
+ },
+ "neurodegenerative_rows": {
+  "case": 2363,
+  "random_median": 2.0,
+  "random_max": 827,
+  "share_of_random_sets_below_case": 1.0
+ }
+}

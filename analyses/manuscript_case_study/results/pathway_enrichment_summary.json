@@ -1,0 +1,26 @@
+{
+ "genes_listed": 26,
+ "genes_annotated": 25,
+ "unannotated": [
+  "CMTM4"
+ ],
+ "background": 22670,
+ "pathways_tested": 16189,
+ "membership_rows": 2229,
+ "tested_by_source": {
+  "GO": 12128,
+  "Reactome": 2740,
+  "WikiPathways": 954,
+  "KEGG": 367
+ },
+ "overlapping_pathways": 1508,
+ "significant": 218,
+ "significant_2plus_genes": 198,
+ "significant_by_source": {
+  "GO": 124,
+  "Reactome": 45,
+  "WikiPathways": 38,
+  "KEGG": 11
+ },
+ "significant_if_adjusted_over_overlapping_only": 1065
+}

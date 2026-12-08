@@ -1,6 +1,6 @@
 # Canonical EVd3x Parquet Tables
 
-This folder contains the 17 canonical EVd3x Parquet tables used by the public analysis code and documented in `tables/`.
+Place a local snapshot of the 17 canonical EVd3x Parquet tables here to run the analysis code. The tables are documented in `tables/` and are not distributed with this repository.
 
 Expected files:
 

@@ -1,6 +1,6 @@
 # Available Analyses
 
-This folder breaks the EVd3x analysis layer into separate runnable workflows. Each script is a thin command line wrapper around one module in `evd3x/analysis/` and reads the included Parquet files from `data/tables/`.
+This folder breaks the EVd3x analysis layer into separate runnable workflows. Each script is a thin command line wrapper around one module in `evd3x/analysis/` and reads a local table snapshot from `data/tables/`. These are simplified reference workflows; the manuscript figures are reproduced by `manuscript_case_study/`.
 
 Run from the repository root.
 

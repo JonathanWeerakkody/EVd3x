@@ -8,7 +8,7 @@ Live platform: <https://evd3x.com>
 
 Public repository: <https://github.com/JonathanWeerakkody/EVd3x>
 
-This repository is a **transparent reference description and analysis-code release** for EVd3x: backend design, agent layer, data substrate, APIs, table schemas, local analysis code, and the 17 canonical Parquet tables. It intentionally excludes manuscript files and frontend HTML/CSS source files.
+This repository is a **transparent reference description and analysis-code release** for EVd3x: backend design, agent layer, data substrate, APIs, table schemas and local analysis code, including the scripts and results for the manuscript case study (`analyses/manuscript_case_study/`). The 17 canonical Parquet tables are documented here but not distributed. It intentionally excludes manuscript files and frontend HTML/CSS source files.
 
 ---
 
@@ -20,7 +20,7 @@ What this repo contains:
 - Detailed backend route/endpoint reference (all Flask routes)
 - Agent layer description (router, analyst, tools, orchestration runtime)
 - **Per-table documentation for all 17 canonical Parquet tables** (see [`tables/`](tables/))
-- **The 17 canonical Parquet tables** in [`data/tables/`](data/tables/)
+- Scripts and summary results for the Alzheimer case study in [`analyses/manuscript_case_study/`](analyses/manuscript_case_study/)
 - Machine-readable schema contract in [`schemas/canonical_tables.json`](schemas/canonical_tables.json)
 - Reusable local analysis and validation package in [`evd3x/`](evd3x/), with individual modules in [`evd3x/analysis/`](evd3x/analysis/)
 - Command-line tools for validation and manifest generation
@@ -34,7 +34,7 @@ What this repo contains:
 What this repo intentionally does NOT contain:
 
 - Frontend source: `templates/index.html`, `static/css/*`, the 18,000-line `static/js/app.js` bundle
-- Raw upstream database dumps beyond the 17 curated canonical Parquet tables
+- Raw upstream database dumps and the merged production Parquet tables
 - Secrets, deployment credentials, API keys
 - Paper / manuscript text and figures
 
@@ -92,8 +92,8 @@ github_repo/
 ├── data/
 │   ├── README.md
 │   ├── data_source_inventory.json   # Machine-readable upstream-source inventory
-│   ├── local_table_manifest.tsv     # Validation manifest for included Parquets
-│   └── tables/                      # The 17 canonical Parquet files
+│   ├── local_table_manifest.tsv     # Row counts and schema check of the release tables
+│   └── tables/                      # Place a local table snapshot here (not distributed)
 ├── scripts/
 │   ├── evd3x_table_recipes.py       # How each canonical table is built
 │   └── evd3x_analysis_modules.py    # Reference scientific algorithms
@@ -226,6 +226,8 @@ Full reference: [API_REFERENCE.md](API_REFERENCE.md).
 
 ## Citation
 
+The preprint below describes the first release. Several of its case-study values have since been corrected (see analyses/manuscript_case_study); cite the revised article once published.
+
 ```bibtex
 @article {Ouares2026.05.06.723262,
 	author = {Ouares, Karima Ait and Weerakkody, Jonathan S.},
@@ -234,7 +236,6 @@ Full reference: [API_REFERENCE.md](API_REFERENCE.md).
 	year = {2026},
 	doi = {10.64898/2026.05.06.723262},
 	publisher = {Cold Spring Harbor Laboratory},
-	abstract = {Extracellular vesicle (EV) studies increasingly generate mixed cargo lists that include genes, proteins, miRNAs, biofluids, cell contexts, disease labels, pathways, and interaction networks. The central interpretive challenge is determining which source supports each record and what level of biological claim that source can justify. We developed EVd3x, a source-attributed multi-omic platform that integrates 28 public resources into 17 canonical Apache Parquet analysis tables and converts molecule, disease, or natural-language queries into a reusable analysis state. The same state can be inspected across linked evidence layers for EV cargo, disease aggregation, pathway enrichment, cell context, ligand{\textendash}receptor evidence, miRNA{\textendash}target support, STRING protein{\textendash}protein interactions, and exportable source rows. We evaluated EVd3x using the disease-first query {\textquotedblleft}early onset Alzheimer{\textquoteright}s disease with behavioral disturbance.{\textquotedblright} The query resolved a PSEN1-centered state with 5 seeds, 109 nodes, and 197 edges, and exported 647 EV evidence rows, 4,053 disease rows, 2,204 pathway rows, 3,555 cell-context/communication/ligand{\textendash}receptor rows, and 4,032 bridge rows. EVd3x recovered familial Alzheimer disease type 3, γ-secretase and Notch context, nervous-system pathway terms, oligodendrocyte-to-astrocyte communication hypotheses, and PSEN1 bridges in which six queried miRNAs, including hsa-miR-107, target PSEN1 directly. These outputs are reported as separable evidence layers rather than as a composite proof score. A table-backed research assistant fine-tuned from Qwen2.5-1.5B-Instruct with QLoRA routes natural-language requests through deterministic retrieval before optional synthesis. EVd3x supports transparent EV hypothesis generation by preserving source attribution from query to export.Competing Interest StatementThe authors have declared no competing interest.Robert E. Leet and Clara Guthrie Patterson Trust Mentored Research Award, Bank of America, Private Bank, Trustee},
 	URL = {https://www.biorxiv.org/content/early/2026/05/11/2026.05.06.723262},
 	eprint = {https://www.biorxiv.org/content/early/2026/05/11/2026.05.06.723262.full.pdf},
 	journal = {bioRxiv}

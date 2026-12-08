@@ -1,6 +1,6 @@
 # Repository Map
 
-This repository is a transparent reference and data release for EVd3x. It includes documentation, the 17 canonical Parquet tables, schema validation, and reusable analysis code. It does not include manuscript files, secrets, or frontend HTML/CSS source.
+This repository is a transparent reference release for EVd3x. It includes documentation, schema validation, reusable analysis code and the manuscript case-study scripts and results; the 17 canonical Parquet tables are not distributed. It does not include manuscript files, secrets, or frontend HTML/CSS source.
 
 ## Top-level files
 
@@ -37,7 +37,7 @@ Installable local package for the public release:
 ## `data/`
 
 - `data_source_inventory.json` — machine-readable inventory of upstream sources
-- `local_table_manifest.tsv` — validation output for the included Parquet release
+- `local_table_manifest.tsv` — row counts and schema check of the release tables
 - `tables/` — the 17 canonical Parquet files
 
 ## `tables/`

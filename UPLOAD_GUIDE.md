@@ -1,6 +1,6 @@
 # Upload Guide for the 17 EVd3x Tables
 
-The repository now includes the 17 canonical Parquet tables in `data/tables/`. This guide is for refreshing, replacing, or releasing those tables.
+The 17 canonical Parquet tables are not distributed with this repository. This guide is for refreshing or validating a local snapshot placed in `data/tables/`.
 
 ## Refresh checklist
 

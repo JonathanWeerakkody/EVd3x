@@ -22,5 +22,7 @@ upstream terms apply (see `docs/license_and_terms.md`). Requirements: pandas, nu
 read the supplementary workbook).
 
 These scripts differ from the lightweight modules in `evd3x/analysis/`, which are simplified references and do not
-reproduce the manuscript figures. The interactive website adjusts pathway P values only across overlapping pathways
-for queries other than the case study.
+reproduce the manuscript figures. The website applies the same Benjamini-Hochberg
+correction across all tested pathways for every query. For collections that mix genes and miRNAs, the website tests
+the query genes and the miRNA-target genes separately by default (the "Genes analysed" selector); the case study keeps
+the pooled 26-gene set used in the manuscript.

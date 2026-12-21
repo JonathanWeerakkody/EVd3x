@@ -7,9 +7,9 @@ Pre-NOTCH Processing in the Endoplasmic Reticulum,Reactome,Signal Transduction,6
 DYRK1A involvement regarding cell proliferation in brain development,WikiPathways,Development & Differentiation,62,6,APP;BACE1;CDK6;MAPT;NOTCH1;PSEN1,5.550483428036065e-11,1.4976129369412642e-07,1.395021501579731e-08,True
 Notch signaling pathway,KEGG,Signal Transduction,68,6,NOTCH1;NOTCH2;NOTCH3;NOTCH4;PSEN1;PSEN2,9.839862247712795e-11,2.2756789989746062e-07,2.1197874670786992e-08,True
 Notch signaling,WikiPathways,Signal Transduction,73,6,NOTCH1;NOTCH2;NOTCH3;NOTCH4;PSEN1;PSEN2,1.524874008850855e-10,3.085773166160812e-07,2.8743875066838618e-08,True
-Alzheimer 39 s disease,WikiPathways,Neurodegenerative Diseases,262,8,APOE;APP;BACE1;CTNNB1;IRS1;MAPT;PSEN1;PSEN2,2.610094007575925e-10,4.3399993794949e-07,4.042695079546796e-08,True
+Alzheimer's disease,WikiPathways,Neurodegenerative Diseases,262,8,APOE;APP;BACE1;CTNNB1;IRS1;MAPT;PSEN1;PSEN2,2.610094007575925e-10,4.3399993794949e-07,4.042695079546796e-08,True
 OSX and miRNAs in tooth development,WikiPathways,Development & Differentiation,34,5,CTNNB1;NOTCH1;NOTCH2;NOTCH3;NOTCH4,2.901567190436573e-10,4.3399993794949e-07,4.042695079546796e-08,True
-Alzheimer 39 s disease and miRNA effects,WikiPathways,Neurodegenerative Diseases,267,8,APOE;APP;BACE1;CTNNB1;IRS1;MAPT;PSEN1;PSEN2,3.0322274183824784e-10,4.3399993794949e-07,4.042695079546796e-08,True
+Alzheimer's disease and miRNA effects,WikiPathways,Neurodegenerative Diseases,267,8,APOE;APP;BACE1;CTNNB1;IRS1;MAPT;PSEN1;PSEN2,3.0322274183824784e-10,4.3399993794949e-07,4.042695079546796e-08,True
 negative regulation of gene expression,GO,DNA Processing & Gene Regulation,269,8,APOE;APP;CRKL;CTNNB1;MAPT;NOTCH1;NOTCH2;PSEN1,3.2169987370398913e-10,4.3399993794949e-07,4.042695079546796e-08,True
 Pre-NOTCH Processing in Golgi,Reactome,Signal Transduction,18,4,NOTCH1;NOTCH2;NOTCH3;NOTCH4,3.481958931102177e-09,4.336110241201011e-06,4.039072360078525e-07,True
 regulation of gene expression,GO,DNA Processing & Gene Regulation,380,8,APOE;APP;CDK6;CRKL;CTNNB1;LRRK2;NOTCH1;PSEN1,4.882529294571558e-09,5.645947624987068e-06,5.259181554438507e-07,True
@@ -1019,7 +1019,7 @@ triglyceride metabolic process,GO,Metabolism,37,1,APOE,0.040034378438729534,0.63
 ventricular septum morphogenesis,GO,Development & Differentiation,37,1,NOTCH1,0.040034378438729534,0.6366567313797568,0.05930436413124179,False
 Aldosterone-regulated sodium reabsorption,KEGG,Other/Uncategorized,38,1,IRS1,0.041094738998046984,0.647792336552466,0.060341642073081646,False
 Diseases of mitotic cell cycle,Reactome,Other Diseases,38,1,CDK6,0.041094738998046984,0.647792336552466,0.060341642073081646,False
-Parkinson 39 s disease pathway,WikiPathways,Neurodegenerative Diseases,38,1,LRRK2,0.041094738998046984,0.647792336552466,0.060341642073081646,False
+Parkinson's disease pathway,WikiPathways,Neurodegenerative Diseases,38,1,LRRK2,0.041094738998046984,0.647792336552466,0.060341642073081646,False
 TNF related weak inducer of apoptosis TWEAK signaling,WikiPathways,Signal Transduction,38,1,CTNNB1,0.041094738998046984,0.647792336552466,0.060341642073081646,False
 Targeted agents in triple negative breast cancer,WikiPathways,Cancer,38,1,IRS1,0.041094738998046984,0.647792336552466,0.060341642073081646,False
 positive regulation of MAP kinase activity,GO,Signal Transduction,38,1,LRRK2,0.041094738998046984,0.647792336552466,0.060341642073081646,False
@@ -1345,7 +1345,7 @@ response to virus,GO,Other/Uncategorized,118,1,CDK6,0.12237603176880334,1.0,0.13
 Regulation of lipid metabolism by PPARalpha,Reactome,Metabolism,119,1,CDK8,0.12334892105604084,1.0,0.13829752635874318,False
 cell morphogenesis,GO,Development & Differentiation,119,1,CTNNB1,0.12334892105604084,1.0,0.13829752635874318,False
 Cell cycle,WikiPathways,Cell Cycle & Proliferation,120,1,CDK6,0.1243207749416157,1.0,0.13897385367824794,False
-Effect of omega 3 PUFA on Huntington 39 s disease pathways,WikiPathways,Neurodegenerative Diseases,120,1,APOE,0.1243207749416157,1.0,0.13897385367824794,False
+Effect of omega 3 PUFA on Huntington's disease pathways,WikiPathways,Neurodegenerative Diseases,120,1,APOE,0.1243207749416157,1.0,0.13897385367824794,False
 Hippo Merlin signaling dysregulation,WikiPathways,Signal Transduction,120,1,CTNNB1,0.1243207749416157,1.0,0.13897385367824794,False
 glucose homeostasis,GO,Other/Uncategorized,120,1,IRS1,0.1243207749416157,1.0,0.13897385367824794,False
 Fragile X syndrome,WikiPathways,Other Diseases,121,1,APP,0.12529159448159166,1.0,0.13974831692177533,False

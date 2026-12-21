@@ -112,25 +112,18 @@ Registered as a Flask blueprint:
 
 ---
 
-## Fine-tuned model
+## Models in the current release (v2.0)
 
-EVd3x ships its own fine-tuned variant of Qwen2.5-1.5B-Instruct:
+The hosted site uses two untuned models served by Ollama 0.40.19: `qwen2.5:1.5b` (Qwen2.5-1.5B-Instruct) for routing, together with deterministic rules, and `gemma4:e2b` (Gemma 4 E2B) for streamed answers to open questions (`MOLECULE_ANSWER_MODEL`). Every answer that contains a number is checked against the retrieved records; if a number does not match, the record-based answer is shown instead.
 
-- **Phase 2 training**: QLoRA on Colab T4, 3 epochs, best `eval_loss=0.0588` (epoch 2).
+## First-release fine-tuned adapter (v1.0)
+
+The first public release used a fine-tuned variant of Qwen2.5-1.5B-Instruct, released at https://huggingface.co/jonbrees/evd3x-agent-lora-qwen15b:
+
+- **Training**: QLoRA on Colab T4, 3 epochs, best `eval_loss=0.0588` (epoch 2).
 - **Adapter**: `agent_training/phase2_runs/full_run/evd3x-agent-lora-qwen15b/` (r=16, α=32).
 - **Merged model**: `agent_training/merged_model/` (Qwen2ForCausalLM, 28 layers, hidden=1536).
 - **GGUF exports** (for Ollama / llama.cpp): `evd3x-qwen-1.5b-f16.gguf`, `evd3x-qwen-1.5b-q4km.gguf`.
 - **Training corpus**: 153,644 embeddings, 3,790 single-turn pairs, 450 dialogues, 438 eval rows across 15 intent categories.
 
----
-
-## Phase status (May 2026)
-
-| Phase | Status |
-|---|---|
-| Phase 0 — KG build | Complete |
-| Phase 1 — training data | Complete |
-| Phase 2 — fine-tuning | Complete |
-| Phase 3–6 — tools / routes / benchmarks | Complete |
-| Phase 7–8 — HuggingFace push, prod deploy of FT model | Pending (`push_to_hub=false`) |
-| Phase 12 — deterministic chat router | Current |
+The manuscript's held-out (424 examples) and stress (621 prompts) evaluations were run on this adapter; the current untuned models were evaluated separately (Supplementary Figure S11).

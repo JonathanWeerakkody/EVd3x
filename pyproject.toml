@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "evd3x-reference"
-version = "0.1.0"
+version = "2.0.0"
 description = "Reference code and table validation utilities for EVd3x canonical data releases."
 readme = "README.md"
 requires-python = ">=3.10"

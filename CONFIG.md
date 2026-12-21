@@ -35,6 +35,8 @@ Complete reference of every environment variable, runtime flag, and config file 
 | `OLLAMA_BASE_URL` | `http://localhost:11434` | Ollama daemon endpoint. |
 | `OLLAMA_MODEL` | `qwen2.5:1.5b` | Router LLM model name. |
 | `OLLAMA_ANALYST_MODEL` | `qwen2.5:1.5b` | Analyst LLM model name (can differ from router). |
+| `MOLECULE_ANSWER_MODEL` | `gemma4:e2b` | Model for streamed answers to open questions; routing stays on `OLLAMA_MODEL`. |
+| `EVD3X_VERSION` | `dev` | Release label written to the startup log (the hosted site runs `2.0.0`). |
 | `OLLAMA_TIMEOUT_SECONDS` | `60` | Per-call timeout. |
 | `EVD3X_AGENT_RUNTIME` | `auto` | `auto` / `simple` / `ollama` / `smolagent` — forces a specific agent runtime. |
 

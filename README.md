@@ -8,6 +8,8 @@ Live platform: <https://evd3x.com>
 
 Public repository: <https://github.com/JonathanWeerakkody/EVd3x>
 
+**Current release: v2.0** (the hosted site at https://evd3x.com). The preprint and the first submitted manuscript describe v1.0, the first public release. v2.0 adds the species and particle screen, untuned local models for routing and answers, and pathway enrichment that tests query genes and miRNA-target genes separately with Benjamini-Hochberg correction across all tested pathways.
+
 This repository is a **transparent reference description and analysis-code release** for EVd3x: backend design, agent layer, data substrate, APIs, table schemas and local analysis code, including the scripts and results for the manuscript case study (`analyses/manuscript_case_study/`). The 17 canonical Parquet tables are documented here but not distributed. It intentionally excludes manuscript files and frontend HTML/CSS source files.
 
 ---
@@ -177,9 +179,9 @@ See [analyses/README.md](analyses/README.md) for commands and required tables.
 | Caching | Flask-Caching SimpleCache (in-process) + custom LRU table cache |
 | Numerics | NumPy, SciPy (hypergeometric tests, BH-FDR), pandas |
 | Visualisation | Cytoscape.js network graphs + D3.js charts (frontend) |
-| Agent — router | Gemma3 / Qwen2.5-1.5B via Ollama, deterministic JSON intent router |
-| Agent — analyst | Local LLM (Ollama) for grounded plain-English explanations |
-| Agent — fine-tuned | QLoRA on Qwen2.5-1.5B-Instruct, GGUF exports (f16, q4_k_m) |
+| Agent — router | Untuned Qwen2.5-1.5B-Instruct (`qwen2.5:1.5b`) via Ollama 0.40.19, with deterministic rules |
+| Agent — answers | Untuned Gemma 4 E2B (`gemma4:e2b`) via Ollama, reading only the retrieved records |
+| Agent — first-release adapter | QLoRA on Qwen2.5-1.5B-Instruct, released at https://huggingface.co/jonbrees/evd3x-agent-lora-qwen15b (not used by the current release) |
 | Hosted app | Hetzner, with Nginx proxying a Gunicorn service |
 
 ---

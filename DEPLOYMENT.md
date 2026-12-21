@@ -115,6 +115,7 @@ See [CONFIG.md](CONFIG.md) for the full list. The minimum to run in production:
 | `OLLAMA_BASE_URL` | optional | `http://localhost:11434` |
 | `OLLAMA_MODEL` | optional | `qwen2.5:1.5b` |
 | `OLLAMA_ANALYST_MODEL` | optional | `qwen2.5:1.5b` |
+| `MOLECULE_ANSWER_MODEL` | optional | `gemma4:e2b` |
 | `EVD3X_KG_PATH` | optional | `/app/evd3x_knowledge_graph.db` |
 | `EVD3X_API_ADMIN_TOKEN` | optional | random hex (required to manage v1 keys) |
 | `MAX_TABLES_IN_MEM` | optional | `6` (default) |

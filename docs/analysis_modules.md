@@ -8,7 +8,7 @@ Filters `ev_evidence` by canonical molecule IDs and preserves provenance columns
 
 ## Pathway enrichment
 
-Runs hypergeometric over-representation testing and Benjamini-Hochberg correction over pathway memberships.
+Runs hypergeometric over-representation testing with Benjamini-Hochberg correction across all tested pathways. Query genes and miRNA-target genes can be tested separately (`layer` parameter).
 
 ## Disease grouping
 

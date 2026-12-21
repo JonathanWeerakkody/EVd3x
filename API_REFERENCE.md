@@ -27,7 +27,7 @@ These power the SPA. They are unauthenticated but same-origin only.
 | GET | `/api/collection_bridge_candidates` | Candidate bridges between two molecule sets |
 | GET | `/api/collective_tissue` | Tissue localisation summary for a collection |
 | GET | `/api/details` | Node detail panel (large, multi-section) |
-| GET | `/api/pathway_enrichment` | Hypergeometric enrichment + BH-FDR |
+| GET | `/api/pathway_enrichment` | Hypergeometric enrichment; BH-FDR across all tested pathways; `layer` = `query`, `targets` or `all` |
 | GET | `/api/ranked_tissues` | Tissues ranked by combined evidence |
 | GET | `/api/available_tissues` | List of supported tissues |
 | GET | `/api/cell_communication` | Cell-cell signalling (v1) |

@@ -39,7 +39,7 @@ Reference description of each scientific analysis algorithm in EVd3x. Each modul
 
 ## 3. Pathway enrichment (`/api/pathway_enrichment`)
 
-**Inputs**: query gene set.
+**Inputs**: query gene set; `layer` = `query` (genes entered by the user), `targets` (genes added as miRNA targets) or `all`. When omitted, `query` is used if the collection has at least three query genes and some miRNA-target genes, and `all` otherwise. The manuscript case-study preset always uses `all`.
 
 **Algorithm**:
 1. Population set = all unique `Gene_ID` in `gene_pathways.parquet`.

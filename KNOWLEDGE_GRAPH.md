@@ -14,74 +14,48 @@ A read-only SQLite database built from the 17 canonical Parquet tables. Used by 
 
 ## Source
 
-Built by `scripts/build_knowledge_graph.py` (in the production app). Reads the 17 Parquet tables and writes a SQLite file. Output: `evd3x_knowledge_graph.db` (and a manifest JSON sibling).
+Built by `scripts/build_knowledge_graph.py` (in the production app) from the Parquet tables. Output: `evd3x_knowledge_graph.db` and a manifest JSON sibling.
 
 ---
 
-## Schema (high level)
+## Schema
 
-The KG is a star schema centred on three node tables and many edge tables:
-
-### Node tables
-| Table | Source | Key |
+| Table | Source | Content |
 |---|---|---|
-| `nodes_mirna` | `miRNAs.parquet` | `miRBase_ID` |
-| `nodes_gene` | `genes.parquet` | `Gene_ID` |
-| `nodes_protein` | `proteins.parquet` | `Protein_ID` |
+| `molecules` | `genes`, `proteins`, `miRNAs` | one row per mRNA, protein or miRNA |
+| `interactions` | `miRNA_targets_scored`, `string_interactions`, protein coding links | `source_id`, `target_id`, `interaction_type`, `confidence_score`, `evidence_source`, `evidence_type` |
+| `pathways`, `pathway_memberships` | `gene_pathways` | pathway records and members |
+| `diseases`, `disease_associations` | `gene_disease_associations`, `mirna_disease_associations` | disease records with PubMed IDs |
+| `cell_types`, `cell_specificity` | `cell_specificity_unified` | cell-type expression |
+| `ev_evidence`, `publications` | `ev_evidence`, `publication_details` | EV-cargo records and publications |
+| `lr_pairs` | `ligand_receptor_pairs_full` | ligand-receptor pairs |
+| `tissue_localization` | `subcellular_location` | localization |
 
-Each carries display-friendly columns (name, symbol, description) for the agent to render without secondary lookups.
+For miRNA-target rows, `evidence_type` holds the evidence class (`experimental` or `predicted only`) and `evidence_source` the supporting databases.
 
-### Edge tables
-| Table | Source | Edge |
-|---|---|---|
-| `edges_mirna_target` | `miRNA_targets_scored` | miRNA → gene (with score, sources) |
-| `edges_gene_pathway` | `gene_pathways` | gene → pathway |
-| `edges_gene_disease` | `gene_disease_associations` | gene → disease |
-| `edges_mirna_disease` | `mirna_disease_associations` | miRNA → disease |
-| `edges_ev_evidence` | `ev_evidence` | molecule → publication |
-| `edges_lr_pair` | `ligand_receptor_pairs_full` | gene → gene (LR) |
-| `edges_ppi` | `string_interactions` (filtered to combined_score ≥ 700) | protein → protein |
-| `edges_cell_specificity` | `cell_specificity_unified` (top-K per gene) | gene → cell type |
+---
 
-### Indexes
-- B-tree indexes on every node primary key
-- Composite indexes on each edge endpoint pair (e.g. `(Gene_ID, Disease_ID)`)
-- Partial indexes for high-confidence subsets (e.g. `combined_score ≥ 900`)
+## Row limits
+
+All miRNA-target pairs with a score of at least 0.7 are loaded. STRING interactions (combined score at least 700) are limited to 500,000 rows, cell-specificity rows to 1,000,000 and disease rows to 300,000 per source table. Full tables remain queryable from the Parquet files. Limits are set with the `KG_MAX_*` environment variables and recorded in the manifest.
 
 ---
 
 ## How the agent uses it
 
-The agent's `query_kg` tool (`evd3x_agent/tools.py`) accepts a structured query specification (start nodes, edge types to traverse, depth, filters) and emits a flat result table. The deterministic intent router converts most chat inputs into one of a handful of canned KG-query templates.
-
-`_conn()` in `tools.py` returns a cached read-only SQLite connection. Multiple tools share this connection.
-
----
-
-## Manifest
-
-A sibling JSON file (`evd3x_knowledge_graph.manifest.json`) records:
-
-- Build timestamp
-- Input Parquet file hashes (for reproducibility)
-- Per-table row count in the KG
-- Filter thresholds used (e.g. STRING `combined_score >= 700`)
-
-The build script refuses to overwrite an existing KG without writing a fresh manifest.
+`evd3x_agent/tools.py` opens the database read-only for molecule, disease, EV-evidence and interaction lookups.
 
 ---
 
 ## Refresh
 
-Whenever the underlying Parquet tables are refreshed:
+After refreshing the Parquet tables:
 
 ```bash
-python scripts/build_knowledge_graph.py \
-    --parquet-dir sample_databases \
-    --out evd3x_knowledge_graph.db
+python scripts/build_knowledge_graph.py --data-dir sample_databases --db evd3x_knowledge_graph.db
 ```
 
-The build is incremental-friendly (writes to a `.new` file then swaps).
+The script replaces the file at `--db`, so build to a new path first if the app is running.
 
 ---
 
@@ -89,4 +63,4 @@ The build is incremental-friendly (writes to a `.new` file then swaps).
 
 - **Read-only at runtime**: the Flask app opens the DB with `mode=ro` URI flags. Writes are only performed by the build script.
 - **Schema can drift**: `tools.py` references concrete table/column names. When the schema changes, both the build script and the tools need to be updated together.
-- **STRING filter**: only PPI edges with `combined_score >= 700` are imported, to keep the KG small (~150 MB). Lower-confidence edges are still queryable directly against `string_interactions.parquet`.
+- **Size**: about the size of the loaded rows plus indexes; not stored in this repository.

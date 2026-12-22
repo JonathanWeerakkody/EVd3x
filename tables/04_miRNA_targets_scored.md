@@ -6,9 +6,9 @@ Scored miRNA→gene target interactions. The largest "edge" table in the network
 
 | Metric | Value |
 |---|---|
-| Rows | **2,639,746** |
-| Columns | 4 |
-| File size | 5.56 MB |
+| Rows | **2,541,210** |
+| Columns | 8 |
+| File size | 13.99 MB |
 | Composite key | (`miRNA_ID`, `Gene_ID`, `Source_Database`) |
 | Upstream sources | miRTarBase, TarBase, TargetScan |
 
@@ -20,6 +20,10 @@ Scored miRNA→gene target interactions. The largest "edge" table in the network
 | `Gene_ID` | string | Ensembl gene ID (links to `genes.Gene_ID`). |
 | `Confidence_Score` | double | Consolidated review score on the 0–10 scale. |
 | `Source_Database` | string | `Scored` in this consolidated snapshot. |
+| `Evidence_Class` | string | `experimental` (miRTarBase or DIANA-TarBase) or `predicted only` (TargetScan alone). |
+| `Evidence_Sources` | string | Supporting source databases, separated by `;`. |
+| `Assays` | string | Assay names reported for experimental pairs. |
+| `PMIDs` | string | PubMed identifiers of the supporting experiments. |
 
 ## Scoring conventions
 
@@ -44,5 +48,6 @@ The processor combines assay annotations from miRTarBase and DIANA-TarBase with 
 
 ## Notes
 
-- Despite 2.6 M rows, the file is only 5.56 MB because the values are highly compressible (string IDs and a consolidated source label). Column pruning + predicate pushdown make queries fast even without an explicit index.
+- The file is small for 2.5 M rows because the values compress well. Column pruning + predicate pushdown make queries fast even without an explicit index.
 - The web app uses filtered scans for this table.
+- TarBase identifiers are matched to the dictionary spelling. Earlier snapshots (2,639,746 rows) stored them in lower case, so TarBase-only pairs could not be retrieved.

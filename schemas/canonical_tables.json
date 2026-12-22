@@ -251,8 +251,8 @@
       "number": 4,
       "dataset_id": "miRNA_targets_scored",
       "parquet_file": "miRNA_targets_scored.parquet",
-      "expected_rows": 2639746,
-      "expected_columns": 4,
+      "expected_rows": 2541210,
+      "expected_columns": 8,
       "primary_or_join_keys": [
         "Gene_ID",
         "miRNA_ID"
@@ -286,6 +286,26 @@
         },
         {
           "name": "Source_Database",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Evidence_Class",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Evidence_Sources",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "Assays",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "PMIDs",
           "type": "string",
           "nullable": true
         }

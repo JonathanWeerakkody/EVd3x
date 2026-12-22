@@ -84,12 +84,12 @@ _b = load("r2_2B.png")
 # description (clamped to six lines in the capture), identifiers and the collection bridge
 _b2 = trim(_b.crop((0, 0, _b.width, 2600)))
 compose(2, (7418, 8108), {
-    "A": (trim(load(r1cap / "s2A.png")), (.026, .004, .486, .236), "fit"),
+    "A": (trim(load("r2_2A.png")), (.026, .004, .486, .236), "fit"),
     "B": (_b2, (.522, .016, .996, .382), "fit"),
     "C": (trim(load("r2_2C.png"), 4), (.020, .240, .478, .600), "fit"),
     "D": (load("r2_2D.png"), (.524, .392, .996, .758), "cut"),
     "E": (original(2, (.024, .612, .497, .998)), (.026, .612, .497, .998), "fit"),
-    "F": (trim(load(r1cap / "s2F.png")), (.524, .775, .996, .998), "fit"),
+    "F": (trim(load("r2_2F.png")), (.524, .775, .996, .998), "fit"),
 }, {"A": (.001, .003), "B": (.497, .012), "C": (.001, .247), "D": (.497, .390), "E": (.001, .610), "F": (.497, .772)})
 
 # Figure 5 (R2): C recaptured with larger text (table and pair matrix); D without the filter controls.

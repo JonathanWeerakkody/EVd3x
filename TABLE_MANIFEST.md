@@ -9,7 +9,7 @@ The 17 canonical Parquet tables that constitute the EVd3x analysis substrate.
 | 1 | `miRNAs.parquet` | 2,656 | 9 | 0.18 MB | [tables/01_miRNAs.md](tables/01_miRNAs.md) |
 | 2 | `genes.parquet` | 21,763 | 13 | 5.65 MB | [tables/02_genes.md](tables/02_genes.md) |
 | 3 | `proteins.parquet` | 19,343 | 14 | 20.96 MB | [tables/03_proteins.md](tables/03_proteins.md) |
-| 4 | `miRNA_targets_scored.parquet` | 2,639,746 | 4 | 5.56 MB | [tables/04_miRNA_targets_scored.md](tables/04_miRNA_targets_scored.md) |
+| 4 | `miRNA_targets_scored.parquet` | 2,541,210 | 8 | 13.99 MB | [tables/04_miRNA_targets_scored.md](tables/04_miRNA_targets_scored.md) |
 | 5 | `gene_pathways.parquet` | 404,758 | 5 | 11.76 MB | [tables/05_gene_pathways.md](tables/05_gene_pathways.md) |
 | 6 | `ev_evidence.parquet` | 234,090 | 8 | 1.05 MB | [tables/06_ev_evidence.md](tables/06_ev_evidence.md) |
 | 7 | `publication_details.parquet` | 3,350 | 9 | 0.31 MB | [tables/07_publication_details.md](tables/07_publication_details.md) |

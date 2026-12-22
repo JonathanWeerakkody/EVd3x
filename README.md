@@ -193,7 +193,7 @@ See [analyses/README.md](analyses/README.md) for commands and required tables.
 | 1 | [miRNAs](tables/01_miRNAs.md) | 2,656 | 9 | 0.18 MB | Canonical miRNA dictionary (miRBase) |
 | 2 | [genes](tables/02_genes.md) | 21,763 | 13 | 5.65 MB | Canonical gene dictionary (Ensembl) |
 | 3 | [proteins](tables/03_proteins.md) | 19,343 | 14 | 20.96 MB | Canonical protein dictionary (UniProt) |
-| 4 | [miRNA_targets_scored](tables/04_miRNA_targets_scored.md) | 2,639,746 | 4 | 5.56 MB | Scored miRNA→gene target interactions |
+| 4 | [miRNA_targets_scored](tables/04_miRNA_targets_scored.md) | 2,541,210 | 8 | 13.99 MB | Scored miRNA→gene target interactions |
 | 5 | [gene_pathways](tables/05_gene_pathways.md) | 404,758 | 5 | 11.76 MB | Gene-to-pathway memberships |
 | 6 | [ev_evidence](tables/06_ev_evidence.md) | 234,090 | 8 | 1.05 MB | EV cargo provenance (sample, isolation, PMID) |
 | 7 | [publication_details](tables/07_publication_details.md) | 3,350 | 9 | 0.31 MB | EV-TRACK-linked publication metadata |

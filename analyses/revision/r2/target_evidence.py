@@ -1,6 +1,6 @@
-"""Rebuild per-pair evidence classes for miRNA_targets_scored from the same inputs and rules
-(data_sources/03_miRNA_targets/process_advanced_targets.py), check that the recomputed scores equal the
-stored Confidence_Score for every pair, and write the class columns to a separate file."""
+"""Build miRNA_targets_scored with per-pair evidence classes from miRTarBase, DIANA-TarBase and TargetScan, using the
+rules of data_sources/03_miRNA_targets/process_advanced_targets.py. TarBase identifiers are matched to the dictionary
+spelling and TarBase assay names to the rubric names; the script reports how the result differs from the table in use."""
 import sys, pandas as pd, numpy as np
 SRC = "/home/evd3x/app/data_sources/03_miRNA_targets/"
 DB = "/home/evd3x/app/sample_databases/"
@@ -23,7 +23,16 @@ mtp = mt.groupby(["miRNA_ID", "Gene_ID"]).agg(miRTarBase_Experiments=("Experimen
 tb = pd.read_csv(SRC + "tarbase_human.tsv", sep="\t", on_bad_lines="warn", low_memory=False,
                  usecols=["mirna_id", "gene_id", "experimental_method", "confidence", "article_pubmed_id"])
 tb["miRNA_ID"] = tb["mirna_id"].astype(str).str.strip().str.lower(); tb["Gene_ID"] = tb["gene_id"].astype(str).str.strip().str.lower()
+# same assay, different spelling in TarBase: use the rubric's names
+tb["experimental_method"] = tb.experimental_method.replace({"Luciferase Reporter Assay": "Luciferase reporter assay",
+                                                           "Western Blot": "Western blot", "Microarrays": "Microarray"})
 tb = tb[tb.miRNA_ID.isin(valid_m) & tb.Gene_ID.isin(valid_g)]
+# restore the dictionary's ID case (the first pipeline kept TarBase IDs lowercased)
+canon_m = {str(x).strip().lower(): str(x).strip() for x in mirnas[mid]}
+canon_g = {str(x).strip().lower(): str(x).strip() for x in genes[gid]}
+tb["miRNA_ID"] = tb.miRNA_ID.map(canon_m); tb["Gene_ID"] = tb.Gene_ID.map(canon_g)
+print("tarbase methods", tb.experimental_method.value_counts().head(15).to_dict())
+print("tarbase confidence", tb.confidence.astype(str).value_counts().head(8).to_dict())
 tbp = tb.groupby(["miRNA_ID", "Gene_ID"]).agg(Tarbase_Experiments=("experimental_method", lambda x: "//".join(x.dropna().unique())),
                                              Tarbase_Confidence=("confidence", "max"),
                                              TarBase_PMIDs=("article_pubmed_id", lambda x: ";".join(sorted(set(x.dropna().astype(str)))[:50]))).reset_index()
@@ -62,17 +71,18 @@ srcs = np.char.add(srcs, np.where(tsx, np.where(mtx | tbx, ";TargetScan", "Targe
 m["Evidence_Sources"] = srcs
 m["Assays"] = [";".join(sorted((set(a.split("//")) | set(b.split("//"))) - {""})) for a, b in zip(m.miRTarBase_Experiments, m.Tarbase_Experiments)]
 m["PMIDs"] = [";".join(sorted(set((a + ";" + b).split(";")) - {""})) for a, b in zip(m.miRTarBase_PMIDs, m.TarBase_PMIDs)]
+m["miRNA_ID"] = m.miRNA_ID.astype(str); m["Gene_ID"] = m.Gene_ID.astype(str)
 cur = pd.read_parquet(DB + "miRNA_targets_scored.parquet")
-cur["_k"] = cur.miRNA_ID + "|" + cur.Gene_ID
-m["_k"] = m.miRNA_ID.astype(str) + "|" + m.Gene_ID.astype(str)
-print("rebuilt duplicate keys", int(m._k.duplicated().sum()), "stored duplicate keys", int(cur._k.duplicated().sum()))
-j = cur.merge(m[["_k", "score_rebuilt", "Evidence_Class", "Evidence_Sources", "Assays", "PMIDs"]], on="_k", how="left")
-print("stored pairs", len(cur), "rebuilt pairs", len(m), "unmatched", int(j.score_rebuilt.isna().sum()))
-d = (j.score_rebuilt - j.Confidence_Score).abs()
-print("score mismatches > 1e-9:", int((d > 1e-9).sum()), "max diff", float(d.max()))
-print(j.Evidence_Class.value_counts(dropna=False).to_dict())
-lower = j.miRNA_ID.str.islower()
-print("lowercase (TarBase-only) rows", int(lower.sum()), j[lower].Evidence_Sources.value_counts().head(5).to_dict())
-print("uppercase rows by class", j[~lower].Evidence_Class.value_counts().to_dict())
-print(j.groupby("Evidence_Class").Confidence_Score.describe())
-j.drop(columns=["_k", "score_rebuilt"]).to_parquet("/home/evd3x/r2test/miRNA_targets_scored_with_evidence.parquet", index=False)
+print("columns", list(cur.columns))
+print("duplicate keys", int(m.duplicated(["miRNA_ID","Gene_ID"]).sum()))
+m["Confidence_Score"] = m.score_rebuilt; m["Source_Database"] = "Scored"
+out = m[list(cur.columns)].copy()
+for c in out.columns:
+    out[c] = out[c].astype(cur[c].dtype)
+old = cur[~cur.miRNA_ID.str.islower()]
+j = old.merge(out, on=["miRNA_ID","Gene_ID"], how="left", suffixes=("_old",""))
+d = j.Confidence_Score - j.Confidence_Score_old
+print("old rows", len(cur), "old reachable", len(old), "new rows", len(out), "lost pairs", int(j.Confidence_Score.isna().sum()))
+print("reachable pairs with changed score", int((d.abs()>1e-9).sum()), "up", int((d>1e-9).sum()), "down", int((d<-1e-9).sum()))
+print(out.Evidence_Class.value_counts().to_dict(), out.Evidence_Sources.value_counts().to_dict())
+out.to_parquet("/home/evd3x/r2test/miRNA_targets_scored_casefix.parquet", index=False)

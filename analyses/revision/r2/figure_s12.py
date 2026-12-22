@@ -59,7 +59,7 @@ ax.set_xlabel("Significant pathways (q ≤ 0.10, p ≤ 0.05)")
 ax.text(2400, -0.75, "Rank", ha="center", va="bottom", fontsize=5.5, color="0.25")
 ax.axvspan(1300, 4200, color="0.96", zorder=0, lw=0)
 ax.tick_params(labelleft=False)
-ax.set_title("Disease-named pathway: top 3 in 7 of 11", loc="left", pad=13)
+ax.set_title(f"Disease-named pathway: top 3 in {int((named.disease_named_rank <= 3).sum())} of {len(ORDER)}", loc="left", pad=13)
 panel_letter(ax, "B", case="upper")
 
 # C: gene-set overlap (Jaccard), lower triangle without the empty first row and last column
@@ -75,7 +75,7 @@ for i in range(J.shape[0]):
 ax.set_xticks(range(J.shape[1]), short[:-1], rotation=90); ax.set_yticks(range(J.shape[0]), short[1:])
 ax.yaxis.tick_right()
 ax.tick_params(length=0); [s.set_visible(False) for s in ax.spines.values()]
-ax.set_title("Sets share few genes (Jaccard)", loc="left", pad=13)
+ax.set_title("Gene overlap between sets (Jaccard)", loc="left", pad=13)
 panel_letter(ax, "C", case="upper")
 
 # D: disease-area profile, log2 share of publications vs all gene-disease rows

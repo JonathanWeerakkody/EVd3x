@@ -6,7 +6,7 @@ import app as a, pandas as pd
 c = a.app.test_client()
 out = {"computed_on": datetime.date.today().isoformat(), "source_cells": ["Oligodendrocytes"]}
 r = c.post("/api/cell_communication_v2", json={"query": a._PAPER_ALZHEIMER_GENE_QUERY, "paper_preset": True,
-    "selected_cells": out["source_cells"], "detail_limit": 5000, "focus_mode": "broad", "heatmap_top_targets": 200}).get_json()
+    "selected_cells": out["source_cells"], "detail_limit": 5000, "focus_mode": "auto", "heatmap_top_targets": 200}).get_json()
 r.pop("paper_support", None)
 out["response"] = r
 cur = a.get_df("lr_pairs")

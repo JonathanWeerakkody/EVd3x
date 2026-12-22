@@ -1,0 +1,568 @@
+SAMPLE,SPECIES,VESICLE TYPE,experiments
+17-day-old embryo leg bone,Gallus gallus,Matrix vesicles,1
+Acinetobacter baumannii,Acinetobacter baumannii,Membrane vesicles,1
+Acinetobacter baumannii,Acinetobacter baumannii,Outer membrane vesicles,1
+Acinetobacter baumannii ,Acinetobacter baumannii,Membrane vesicles,2
+Acute lymphoblastic leukemia cells,Homo sapiens,Extracellular vesicles,1
+Adipocytes,Homo sapiens,Extracellular vesicles,2
+Adipocytes,Mus musculus,Exosomes,18
+Adipocytes,Mus musculus,Extracellular vesicles,4
+Adipocytes,Mus musculus,Microvesicles,1
+Adipocytes,Rattus norvegicus,Microvesicles,7
+Adipose tissue-derived stem cells,Homo sapiens,Exosomes,1
+Adipose-derived mesenchymal stem cells,Homo sapiens,Exosomes,2
+Aeromonas hydrophila,Aeromonas hydrophila,Outer membrane vesicles,2
+Amblyomma americanum,Amblyomma americanum,Extracellular vesicles,1
+Amniotic fluid,Homo sapiens,Exosomes,1
+Amniotic fluid,Mus musculus,Exosomes,1
+Aqueous humor,Homo sapiens,Exosomes,1
+Aqueous humor ,Homo sapiens,Exosomes,1
+Ascites,Homo sapiens,Exosomes,5
+Ascites,Homo sapiens,Microvesicles,4
+Ascitic fluid,Homo sapiens,Extracellular vesicles,13
+Ascitic fluid,Mus musculus,Extracellular vesicles,4
+Astrocytes,Rattus norvegicus,Microvesicles,1
+Astrocytoma cells,Homo sapiens,Extracellular vesicles,6
+Atherosclerotic plaques ,Homo sapiens,Apoptotic bodies,1
+B cells,Homo sapiens,Exosomes,13
+B cells,Homo sapiens,Exosomes/Extracellular vesicles/Microvesicles,2
+B cells,Homo sapiens,Exosomes/Microvesicles/Oncosomes/Microparticles,4
+B cells,Homo sapiens,Microparticles,4
+B cells,Homo sapiens,Small extracellular vesicles,2
+B cells,Mus musculus,Exosomes,1
+Bacillus anthracis ,Bacillus anthracis,Extracellular vesicles,1
+Basophilic leukemia cells,Rattus norvegicus,Exosomes,2
+Bladder cancer cells,Homo sapiens,Exosomes,1
+Bladder cancer cells,Homo sapiens,Extracellular vesicles,5
+Blood,Homo sapiens,Extracellular vesicles,3
+Blood,Homo sapiens,Small extracellular vesicles,1
+Bone,Homo sapiens,Extracellular vesicles,2
+Bone,Mus musculus,Extracellular vesicles,7
+Bone marrow cells,Homo sapiens,Exosomes,1
+Bone marrow cells,Mus musculus,Extracellular vesicles,4
+Bone marrow mesenchymal stem cells,Homo sapiens,Exosomes,4
+Bone marrow mesenchymal stem cells,Rattus norvegicus,Exosomes,4
+Bone marrow mesenchymal stromal cells,Homo sapiens,Exosomes,5
+Bovine milk,Bos taurus,Exosomes,7
+Bovine milk,Bos taurus,Exosomes/Membrane vesicles,1
+Bovine milk,Bos taurus,Extracellular vesicles,41
+Brain,Mus musculus,Exosomes,5
+Brain cancer cells,Homo sapiens,Extracellular vesicles,7
+Brain cancer cells,Mus musculus,Exosomes,1
+Brain endothelial cells,Homo sapiens,Extracellular vesicles,1
+Breast cancer cells,Homo sapiens,Apoptotic bodies,4
+Breast cancer cells,Homo sapiens,Exomeres,2
+Breast cancer cells,Homo sapiens,Exosomes,79
+Breast cancer cells,Homo sapiens,Extracellular vesicles,48
+Breast cancer cells,Homo sapiens,Membrane vesicles/Microparticles,1
+Breast cancer cells,Homo sapiens,Microvesicles,12
+Breast cancer cells,Homo sapiens,Small extracellular vesicles,43
+Breast cancer cells,Homo sapiens,Supermeres,2
+Breast cancer cells,Mus musculus,Exosomes,15
+Breast cancer cells,Mus musculus,Extracellular vesicles,3
+Breast cancer cells,Mus musculus,Small extracellular vesicles,6
+Breast cancer cells,Rattus norvegicus,Extracellular vesicles,1
+Breast milk,Homo sapiens,Exosomes,5
+Breast milk,Homo sapiens,Extracellular vesicles,20
+Breast milk,Homo sapiens,Microvesicles,1
+Bronchial epithelial cells,Homo sapiens,Extracellular vesicles,9
+Bronchoalveolar lavage fluid,Homo sapiens,Exosomes,7
+Bronchoalveolar lavage fluid,Homo sapiens,Microvesicles,4
+Bronchoalveolar lavage fluid,Mus musculus,Exosomes,3
+Burkholderia pseudomallei,Burkholderia pseudomallei,Outer membrane vesicles,1
+Burkitt's lymphoma,Homo sapiens,Microvesicles,2
+Candida albicans,Candida albicans,Extracellular vesicles,3
+Caput luminal fluid,Bos taurus,Membrane vesicles,1
+Cardiomyocytes,Mus musculus,Exosomes/Extracellular vesicles,3
+Cardiomyocytes,Mus musculus,Exosomes/Membrane vesicles/Microvesicles/Prostasomes,1
+Cardiomyocytes,Rattus norvegicus,Exosomes,28
+Cardiosphere-derived cells,Homo sapiens,Extracellular vesicles,9
+Carotid atherosclerotic plaques,Homo sapiens,Microparticles,2
+Cauda luminal fluid,Bos taurus,Membrane vesicles,1
+Cerebrospinal fluid,Homo sapiens,Exosomes,4
+Cerebrospinal fluid,Homo sapiens,Extracellular vesicles,25
+Cervical cancer cells,Homo sapiens,Exosomes,10
+Cervical cancer cells,Homo sapiens,Extracellular vesicles,35
+Cholangiocarcinoma cells,Homo sapiens,Exosomes,9
+Cholangiocytes,Homo sapiens,Exosomes,2
+Chondrocytes,Homo sapiens,Small extracellular vesicles,5
+Chronic lymphocytic leukemia cells,Homo sapiens,Exosomes,7
+Clonorchis sinensis,Clonorchis sinensis,Extracellular vesicles,1
+Colon cancer cells,Homo sapiens,Exomeres,1
+Colon cancer cells,Homo sapiens,Exosomes,2
+Colon cancer cells,Homo sapiens,Extracellular vesicles,10
+Colon cancer cells,Homo sapiens,Small extracellular vesicles,2
+Colon cancer cells,Homo sapiens,Supermeres,1
+Colon cancer cells,Mus musculus,Extracellular vesicles,2
+Colon cancer cells,Mus musculus,Microvesicles,1
+Colon cancer cells,Mus musculus,Small extracellular vesicles,1
+Colon epithelial cells,Homo sapiens,Extracellular vesicles,1
+Colorectal cancer cells,Homo sapiens,Exomeres,4
+Colorectal cancer cells,Homo sapiens,Exosomes,37
+Colorectal cancer cells,Homo sapiens,Exosomes/Extracellular vesicles/Microvesicles,3
+Colorectal cancer cells,Homo sapiens,Exosomes/Extracellular vesicles/Microvesicles/Ectosomes,2
+Colorectal cancer cells,Homo sapiens,Exosomes/Membrane vesicles,2
+Colorectal cancer cells,Homo sapiens,Extracellular vesicles,72
+Colorectal cancer cells,Homo sapiens,Microvesicles,8
+Colorectal cancer cells,Homo sapiens,Non-vesicular nanoparticles,1
+Colorectal cancer cells,Homo sapiens,Small extracellular vesicles,4
+Colorectal cancer cells,Homo sapiens,Supermeres,4
+Colorectal cancer cells,Mus musculus,Exosomes,3
+Colorectal cancer cells,Mus musculus,Extracellular vesicles,1
+Cortical neurons,Rattus norvegicus,Exosomes,1
+Cryptococcus neoformans,Cryptococcus neoformans,Exosomes/Extracellular vesicles,1
+Cystic fluid,Homo sapiens,Extracellular vesicles,1
+Dendritic cells,Homo sapiens,Exosomes,5
+Dendritic cells,Homo sapiens,Extracellular vesicles,8
+Dendritic cells,Homo sapiens,Microvesicles,3
+Dendritic cells,Mus musculus,Exosomes,3
+Dendritic cells,Mus musculus,Exosomes/Nanovesicles,2
+Dendritic cells,Mus musculus,Extracellular vesicles,3
+Dendritic cells,Rattus norvegicus,Exosomes,2
+Dermacentor andersoni,Dermacentor andersoni,Extracellular vesicles,1
+Dermal fibroblast cells,Homo sapiens,Extracellular vesicles,1
+Drosophila S2 cells,Drosophila melanogaster,Exosomes,1
+Drosophila S2 cells,Drosophila melanogaster ,Exosomes,1
+Drosophila wing imaginal Disc,Drosophila melanogaster ,Extracellular vesicles,2
+Duodenal cancer cells,Homo sapiens,Exosomes,9
+Echinostoma caproni ,Echinostoma caproni,Exosomes/Extracellular vesicles/Microvesicles,1
+Edwardsiella tarda  ,Edwardsiella tarda,Membrane vesicles,1
+Embryonic cells,Drosophila melanogaster,Exosomes,1
+Embryonic cells,Oncorhynchus tshawytscha,Exosomes,1
+Embryonic fibroblasts,Mus musculus,Exosomes,2
+Embryonic fibroblasts,Mus musculus,Extracellular vesicles,21
+Embryonic kidney cells,Homo sapiens,Exosomes,19
+Embryonic kidney cells,Homo sapiens,Extracellular vesicles,42
+Embryonic kidney cells,Homo sapiens,Small extracellular vesicles,13
+Embryonic kidney cells,Mus musculus,Extracellular vesicles,2
+Embryonic kidney cells ,Homo sapiens,Exosomes,16
+Embryonic kidney cells ,Homo sapiens,Extracellular vesicles,2
+Embryonic kidney cells ,Homo sapiens,Microvesicles,2
+Embryonic stem cells,Homo sapiens,Microvesicles,1
+Endometrium-derived mesenchymal stem cells,Homo sapiens,Exosomes,2
+Endothelial cells,Homo sapiens,Exosomes/Extracellular vesicles,1
+Endothelial cells,Homo sapiens,Membrane vesicles,1
+Endothelial cells,Homo sapiens,Membrane vesicles/Extracellular vesicles,1
+Endothelial cells,Homo sapiens,Microparticles,7
+Endothelial cells,Homo sapiens,Microvesicles,3
+Endothelial cells,Mus musculus,Exosomes,2
+Endothelial cells,Rattus norvegicus,Microparticles,1
+Endothelial cells ,Homo sapiens,Microparticles,1
+Epidermoid cancer cells,Homo sapiens,Extracellular vesicles,1
+Epidermoid cancer cells,Homo sapiens,Microvesicles,2
+Epididymal epithelial cells,Mus musculus,Extracellular vesicles,5
+Epididymal fluid,Bos taurus,Microvesicles,1
+Epididymal fluid,Homo sapiens,Prostasomes,1
+Epididymal fluid,Mus musculus,Epididymosomes,1
+Epimastigotes,Trypanosoma cruzi,Exosomes/Extracellular vesicles/Ectosomes,2
+Epithelial cells,Bos taurus,Membrane vesicles,2
+Epithelial cells,Homo sapiens,Exosomes,2
+Epithelial cells,Homo sapiens,Membrane blebs,1
+Epithelial cells,Homo sapiens,Microvesicles,1
+Epithelial cells,Oryctolagus cuniculus,Exosomes,1
+Epithelial cells ,Homo sapiens,Exosomes,3
+Epithelial cells ,Salmo salar,Exosomes,1
+Escherichia coli,Escherichia coli,Exosomes,23
+Escherichia coli,Escherichia coli,Outer membrane vesicles,21
+Escherichia coli ,Escherichia coli,Membrane vesicles,1
+Esophageal cancer cells,Homo sapiens,Extracellular vesicles,11
+Ewing's sarcoma cells,Homo sapiens,Exosomes/Extracellular vesicles,3
+Faeces,Homo sapiens,Exosomes,2
+Faeces,Homo sapiens,Extracellular vesicles,18
+Faeces,Mus musculus,Exosomes,6
+Faeces,Mus musculus,Outer membrane vesicles,2
+Fasciola hepatica ,Fasciola hepatica,Exosomes/Extracellular vesicles/Microvesicles,1
+Fibroblasts,Homo sapiens,Exosomes,5
+Fibroblasts,Homo sapiens,Extracellular vesicles,27
+Fibroblasts,Mus musculus,Exosomes,1
+Fibroblasts,Mus musculus,Extracellular vesicles,7
+Fibroblasts,Mus musculus,Large extracellular vesicles,1
+Follicular fluid,Equus caballus ,Exosomes,2
+Follicular fluid,Equus caballus ,Microvesicles,1
+Forebrain neurons,Mus musculus,Extracellular vesicles,2
+Foreskin fibroblasts,Homo sapiens,Exosomes,1
+Francisella novicida ,Francisella novicida,Membrane vesicles,2
+Francisella philomiragia ,Francisella philomiragia,Membrane vesicles,1
+Francisella tularensis ,Francisella tularensis,Membrane vesicles,1
+Gastric cancer cells,Homo sapiens,Exosomes,3
+Gastric cancer cells,Homo sapiens,Extracellular vesicles,6
+Gastric cancer cells,Homo sapiens,Large extracellular vesicles,3
+Gastric cancer cells,Homo sapiens,Small extracellular vesicles,3
+Glial cells,Homo sapiens,Exosomes,2
+Glioblastoma cells,Homo sapiens,Exosomes,13
+Glioblastoma cells,Homo sapiens,Exosomes ,2
+Glioblastoma cells,Homo sapiens,Extracellular vesicles,8
+Glioblastoma cells,Homo sapiens,Microvesicles,8
+Glioblastoma cells,Homo sapiens,Small extracellular vesicles,1
+Glioma cells,Homo sapiens,Exosomes,1
+Glioma cells,Homo sapiens,Extracellular vesicles,2
+Glioma cells,Homo sapiens,Microvesicles,2
+Glioma stem cells,Homo sapiens,Extracellular vesicles,1
+Haemophilus parasuis,Haemophilus parasuis,Outer membrane vesicles,1
+Head kidney leukocytes,Salmo salar,Exosomes,1
+Helicobacter pylori,Helicobacter pylori,Outer membrane vesicles,3
+Helicobacter pylori ,Helicobacter pylori,Membrane vesicles,2
+Heligmosomoides polygyrus,Heligmosomoides polygyrus,Exosomes,3
+Hematocytes,Drosophila melanogaster,Microvesicles,3
+Hemolymph,Drosophila melanogaster,Exosomes,9
+Hepatic stellate cells,Homo sapiens,Exosomes,4
+Hepatic stellate cells ,Homo sapiens,Large extracellular vesicles,46
+Hepatic stellate cells ,Homo sapiens,Small extracellular vesicles,2
+Hepatic stellate cells ,Mus musculus,Large extracellular vesicles,13
+Hepatocytes,Homo sapiens,Extracellular vesicles,4
+Hepatocytes,Homo sapiens,Microvesicles,1
+Hepatocytes,Mus musculus,Exosomes,7
+Hepatocytes,Mus musculus,Extracellular vesicles,14
+Hepatocytes,Mus musculus,Large extracellular vesicles,2
+Hepatocytes,Rattus norvegicus,Exosomes,1
+Hepatoma cells,Homo sapiens,Exosomes,4
+Hippocampal neuronal cells,Mus musculus,Exosomes,6
+Hippocampal neuronal cells,Mus musculus,Extracellular vesicles,4
+Hippocampal neuronal cells,Rattus norvegicus,Small extracellular vesicles,2
+Human embryonic kidney cells,Homo sapiens,Extracellular vesicles,18
+Hypertrophic chondrocytes,Mus musculus,Extracellular vesicles,1
+Induced pluripotent stem cell-derived neurons,Homo sapiens,Extracellular vesicles,8
+Inflammatory fluid,Homo sapiens,Microvesicles,1
+Insulinoma cells,Mus musculus,Exosomes,2
+Insulinoma cells,Rattus norvegicus,Exosomes,5
+Insulinoma cells,Rattus norvegicus,Microparticles,3
+Intestinal epithelial cells,Homo sapiens,Exosomes,1
+Islets,Homo sapiens,Exosomes,2
+Islets,Rattus norvegicus,Exosomes,3
+Ixodes scapularis,Ixodes scapularis,Extracellular vesicles,3
+Keratinocytes,Homo sapiens,Exosomes,4
+Keratinocytes,Mus musculus,Exosomes,2
+Kidney cancer cells,Homo sapiens,Extracellular vesicles,8
+Kidney cancer cells,Homo sapiens,Small extracellular vesicles,2
+Kidney cells,Canis lupus familiaris,Exosomes,2
+Kidney cells,Canis lupus familiaris,Exosomes/Extracellular vesicles,2
+Kidney cells,Canis lupus familiaris,Microvesicles,2
+Kidney cells,Mus musculus,Exosomes,6
+Kidney epithelial cells,Canis lupus familiaris,Exosomes,53
+Kidney epithelial cells,Homo sapiens,Exosomes,1
+Kidney epithelial cells,Mus musculus,Extracellular vesicles,4
+Kidney medullary cells,Mus musculus,Large extracellular vesicles,1
+Kidney medullary cells,Mus musculus,Small extracellular vesicles,6
+Klebsiella pneumoniae,Klebsiella pneumoniae,Outer membrane vesicles,1
+Klebsiella pneumoniae ,Klebsiella pneumoniae,Membrane vesicles,1
+Lactobacillus crispatus,Lactobacillus crispatus,Extracellular vesicles,2
+Lactobacillus gasseri,Lactobacillus gasseri,Extracellular vesicles,2
+Lactococcus lactis,Lactococcus lactis,Extracellular vesicles,1
+Lemon juice,Citrus Limon L.,Microvesicles,1
+Leukemia cells,Homo sapiens,Exosomes,6
+Leukemia cells,Homo sapiens,Extracellular vesicles,7
+Leukemia cells,Homo sapiens,Membrane vesicles/Microparticles,1
+Leukemia cells,Homo sapiens,Microvesicles,4
+Leukocytes,Homo sapiens,Extracellular vesicles,1
+Leukocytes,Salmo salar,Apoptotic bodies,2
+Leukocytes,Salmo salar,Exosomes,22
+Leukocytes,Salmo salar,Microvesicles,2
+Listeria monocytogenes ,Listeria monocytogenes,Membrane vesicles,2
+Liver,Mus musculus,Exosomes,2
+Liver,Mus musculus,Extracellular vesicles,2
+Liver cancer cells,Homo sapiens,Exosomes,4
+Liver cancer cells,Homo sapiens,Extracellular vesicles,24
+Liver cancer cells,Homo sapiens,Extracellular vesicles ,18
+Liver cancer cells,Mus musculus,Microparticles,4
+Liver stem cells,Homo sapiens,Microvesicles,1
+Lung cancer cells,Homo sapiens,Exomeres,1
+Lung cancer cells,Homo sapiens,Exosomes,48
+Lung cancer cells,Homo sapiens,Extracellular vesicles,25
+Lung cancer cells,Homo sapiens,Microvesicles,13
+Lung cancer cells,Homo sapiens,Small extracellular vesicles,70
+Lung cancer cells,Homo sapiens,Supermeres,1
+Lung cancer cells,Mus musculus,Exosomes,1
+Lung cancer cells,Mus musculus,Extracellular vesicles,8
+Lung cancer cells,Mus musculus,Small extracellular vesicles,3
+Lung cells,Mus musculus,Microvesicles,1
+Lung epithelial cells,Homo sapiens,Exosomes,5
+Lung epithelial cells,Homo sapiens,Extracellular vesicles,2
+Lung epithelial cells,Homo sapiens,Small extracellular vesicles,8
+Lung epithelial cells,Mus musculus,Exosomes,1
+Lung epithelial cells,Mus musculus,Extracellular vesicles,1
+Lung tissue,Mus musculus,Extracellular vesicles,1
+Lymphoblasts,Homo sapiens,Exosomes,2
+Lymphocytes,Homo sapiens,Exosomes,2
+Lymphoma cells,Homo sapiens,Exosomes,1
+Lymphoma cells,Homo sapiens,Extracellular vesicles,31
+Macrophage,Homo sapiens,Exosomes,18
+Macrophage,Homo sapiens,Extracellular vesicles,3
+Macrophage,Homo sapiens,Microvesicles,2
+Macrophage,Homo sapiens,Microvesicles/Exosomes,1
+Macrophage,Mus musculus,Exosomes,13
+Macrophage,Mus musculus,Extracellular vesicles,20
+Macrophage,Mus musculus,Large extracellular vesicles,1
+Malignant pleural effusions,Homo sapiens,Exosomes,6
+Malignant pleural effusions,Homo sapiens,Exosomes/Microvesicles/Ectosomes/Microparticles,1
+Mammary cancer-associated fibroblasts,Homo sapiens,Exosomes,1
+Mammary epithelial cells,Homo sapiens,Exosomes,5
+Mammary epithelial cells,Homo sapiens,Extracellular vesicles,5
+Mammary epithelial cells,Homo sapiens,Small extracellular vesicles,1
+Mammary epithelial cells,Rattus norvegicus,Extracellular vesicles,1
+Mast cells,Homo sapiens,Exosomes,1
+Mast cells,Homo sapiens,Exosomes/Extracellular vesicles,2
+Mast cells,Homo sapiens,Extracellular vesicles,2
+Mast cells,Mus musculus,Exosomes,3
+Mast cells,Mus musculus,Exosomes/Nanovesicles,2
+Mast cells,Mus musculus|Homo sapiens,Exosomes,1
+Medulloblastoma cells,Homo sapiens,Exosomes,1
+Medulloblastoma cells,Homo sapiens,Exosomes/Membrane vesicles/Extracellular vesicles,1
+Melanocytes,Homo sapiens,Small extracellular vesicles,2
+Melanoma cells,Homo sapiens,Exosomes,36
+Melanoma cells,Homo sapiens,Exosomes/Microvesicles,5
+Melanoma cells,Homo sapiens,Extracellular vesicles,18
+Melanoma cells,Homo sapiens,Microvesicles,13
+Melanoma cells,Homo sapiens,Small extracellular vesicles,13
+Melanoma cells,Mus musculus,Exosomes,20
+Melanoma cells,Mus musculus,Extracellular vesicles,4
+Melanoma cells,Mus musculus,Microvesicles,1
+Melanoma cells,Mus musculus,Small extracellular vesicles,8
+Melanoma cells ,Homo sapiens,Exosomes,4
+Melanoma cells ,Homo sapiens,Exosomes/Microvesicles,1
+Melanoma cells ,Homo sapiens,Microvesicles,1
+Mesenchymal stem cells,Homo sapiens,Exosomes,4
+Mesenchymal stem cells,Homo sapiens,Extracellular vesicles,3
+Mesenchymal stem cells,Homo sapiens,Microvesicles,2
+Mesenchymal stem cells,Macaca fascicularis,Small extracellular vesicles,6
+Mesenchymal stem cells,Mus musculus,Exosomes,1
+Mesenchymal stem cells,Mus musculus,Small extracellular vesicles,2
+Mesenchymal stem cells,Rattus norvegicus,Exosomes,1
+Mesenchymal stem cells ,Homo sapiens,Microvesicles,3
+Mesothelioma cells,Homo sapiens,Exosomes,1
+Metacyclic trypomastigotes,Trypanosoma cruzi,Exosomes/Extracellular vesicles/Ectosomes,1
+Microglia,Mus musculus,Exosomes,1
+Microglia,Mus musculus,Small extracellular vesicles,2
+Monocyte/macrophage-like cells,Mus musculus,Exosomes,1
+Monocytes,Homo sapiens,Exosomes,5
+Monocytes,Homo sapiens,Extracellular vesicles,18
+Monocytes,Homo sapiens,Microparticles,4
+Monocytes,Homo sapiens,Microvesicles,2
+Monocytes,Homo sapiens,Small extracellular vesicles,8
+Monocytic leukemia cells,Homo sapiens,Exosomes,6
+Monocytic leukemia cells,Homo sapiens,Extracellular vesicles,10
+Monocytic leukemia cells,Homo sapiens,Microvesicles,1
+Mononuclear cells,Homo sapiens,Microparticles,1
+Motor neuron-like cells,Mus musculus,Small extracellular vesicles,2
+Mouse embryonic fibroblasts,Mus musculus,Extracellular vesicles,4
+Mouse myoblast,Mus musculus,Microvesicles,1
+Mov neuroglial cell,Mus musculus,Exosomes,1
+Murine myoblast,Mus musculus,Extracellular vesicles,1
+Murine myotubues,Mus musculus,Extracellular vesicles,1
+Muscle,Mus musculus,Exosomes,2
+Myeloid leukemia cells,Homo sapiens,Exosomes,7
+Myeloid-derived suppressor cells,Mus musculus,Exosomes,8
+Myoblasts,Homo sapiens,Extracellular vesicles,1
+Myxococcus xanthus,Myxococcus xanthus,Membrane vesicles,1
+Myxococcus xanthus ,Myxococcus xanthus,Membrane vesicles,1
+Nasopharyngeal carcinoma cells,Homo sapiens,Exosomes,1
+Natural killer cells,Homo sapiens,Extracellular vesicles,3
+Natural killer cells,Homo sapiens,Small extracellular vesicles,2
+Neisseria meningitidis ,Neisseria meningitidis,Membrane vesicles,4
+Neonatal myoblast cells,Homo sapiens,Microvesicles/Nanovesicles,2
+Neural stem cells,Homo sapiens,Exosomes/Membrane vesicles,1
+Neural stem cells,Rattus norvegicus,Exosomes,2
+Neuroblastoma cells,Homo sapiens,Exosomes,4
+Neuroblastoma cells,Homo sapiens,Exosomes/Membrane vesicles,1
+Neuroblastoma cells,Homo sapiens,Extracellular vesicles,1
+Neuroblastoma cells,Mus musculus,Extracellular vesicles,27
+Neuronal cells,Mus musculus,Exosomes,5
+Neutrophils,Homo sapiens,Microparticles,2
+Normal colon fibroblasts,Homo sapiens,Extracellular vesicles,1
+Normal mammary epithelial cells,Homo sapiens,Exosomes,1
+Notochord cells,Gallus gallus ,Exosomes,2
+Oligodendrocytes,Mus musculus,Exosomes,3
+Oligodendrocytes,Mus musculus,Microvesicles,1
+Oral cancer cells,Homo sapiens,Extracellular vesicles,15
+Oral epithelial cells,Homo sapiens,Extracellular vesicles,1
+Oral mucosa,Homo sapiens,Extracellular vesicles,2
+Osteoblasts,Homo sapiens,Matrix vesicles,8
+Osteoblasts,Mus musculus,Matrix vesicles,1
+Osteocytes,Mus musculus,Exosomes,1
+Osteosarcoma cells,Homo sapiens,Exosomes,1
+Osteosarcoma cells,Homo sapiens,Extracellular vesicles,3
+Osteosarcoma cells,Homo sapiens,Large extracellular vesicles,1
+Osteosarcoma cells,Homo sapiens,Matrix vesicles,1
+Osteosarcoma cells,Homo sapiens,Medium extracellular vesicles,1
+Osteosarcoma cells,Homo sapiens,Small extracellular vesicles,1
+Ovarian cancer cells,Homo sapiens,Exosomes,9
+Ovarian cancer cells,Homo sapiens,Extracellular vesicles,13
+Ovarian cancer cells,Homo sapiens,Microvesicles,1
+Ovarian cancer cells ,Homo sapiens,Exosomes,2
+Ovarian epithelial cells,Cricetulus griseus,Extracellular vesicles,7
+Ovarian epithelial cells,Mus musculus,Extracellular vesicles,1
+Pancreatic cancer cells,Homo sapiens,Exomeres,1
+Pancreatic cancer cells,Homo sapiens,Exosomes,40
+Pancreatic cancer cells,Homo sapiens,Extracellular vesicles,46
+Pancreatic cancer cells,Homo sapiens,Microvesicles,2
+Pancreatic cancer cells,Homo sapiens,Small extracellular vesicles,1
+Pancreatic cancer cells,Homo sapiens,Supermeres,1
+Pancreatic cancer cells,Mus musculus,Exosomes,4
+Pancreatic cancer cells,Rattus norvegicus,Exosomes,2
+Pancreatic cells,Mus musculus,Exosomes,1
+Pancreatic cells,Rattus norvegicus,Microvesicles,1
+Pancreatic duct epithelial cells,Homo sapiens,Exosomes,4
+Pancreatic duct epithelial cells,Homo sapiens,Extracellular vesicles,4
+Pancreatic duct epithelial cells,Mus musculus,Exosomes,3
+Pancreatic duct fluid,Homo sapiens,Exosomes,4
+Paracoccidioides brasiliensis ,Paracoccidioides brasiliensis,Extracellular vesicles,3
+Peripheral blood mononucelar cells,Homo sapiens,Microvesicles,2
+Pheochromocytoma cells,Mus musculus,Large dense core vesicles,2
+Placenta,Homo sapiens,Exosomes,2
+Placenta,Homo sapiens,Microvesicles,6
+Placenta choriocarcinoma cells,Homo sapiens,Exosomes,2
+Placental mesenchymal stem cells,Homo sapiens,Exosomes,6
+Plasma,Homo sapiens,Exomeres,2
+Plasma,Homo sapiens,Exosomes,85
+Plasma,Homo sapiens,Extracellular vesicles,153
+Plasma,Homo sapiens,Extracellular vesicles ,2
+Plasma,Homo sapiens,Extracellular vesicles/Exosomes,3
+Plasma,Homo sapiens,Membrane vesicles/Microparticles,1
+Plasma,Homo sapiens,Microparticles,36
+Plasma,Homo sapiens,Microvesicles,17
+Plasma,Homo sapiens,Small extracellular vesicles,18
+Plasma,Homo sapiens,Supermeres,2
+Plasma,Mus musculus,Exosomes,13
+Plasma,Mus musculus,Extracellular vesicles,7
+Plasma,Mus musculus,Large extracellular vesicles,2
+Plasma,Mus musculus,Microvesicles,4
+Plasma,Mus musculus,Small extracellular vesicles,1
+Plasma,Rattus norvegicus,Extracellular vesicles,3
+Plasma,Rattus norvegicus,Microparticles,2
+Plasma,Rattus norvegicus,Small extracellular vesicles,5
+Plasma ,Homo sapiens,Extracellular vesicles,7
+Platelets,Homo sapiens,Exosomes,1
+Platelets,Homo sapiens,Extracellular vesicles,21
+Platelets,Homo sapiens,Microparticles,8
+Platelets,Homo sapiens,Microvesicles,3
+Platelets,Homo sapiens,Platelet-derived microparticles,6
+Platelets,Mus musculus,Extracellular vesicles,5
+Platelets,Mus musculus,Platelet-derived microparticles,1
+Pluripotent stem cells,Homo sapiens,Exosomes,1
+Podocytes,Mus musculus,Exosomes,2
+Polarised retinal pigmented epithelial cells,Sus scrofa,Exosomes,10
+Polarised retinal pigmented epithelial cells,Sus scrofa,Extracellular vesicles,2
+Posterior longitudinal ligament,Homo sapiens,Small extracellular vesicles,2
+Primary cardiosphere-derived cells,Homo sapiens,Extracellular vesicles,2
+Primary cortical neurons,Mus musculus,Extracellular vesicles,11
+Primary microglial cells,Rattus norvegicus,Exosomes,4
+Primary prostate stromal cells ,Homo sapiens,Extracellular vesicles,6
+Prochlorococcus marinus,Prochlorococcus marinus ,Extracellular vesicles,2
+Prostate cancer cells,Homo sapiens,Exosomes,36
+Prostate cancer cells,Homo sapiens,Exosomes/Membrane vesicles/Microvesicles,1
+Prostate cancer cells,Homo sapiens,Exosomes/Microvesicles,1
+Prostate cancer cells,Homo sapiens,Extracellular vesicles,28
+Prostate epithelial cells ,Homo sapiens,Exosomes,8
+Proximal tubular epithelial cells,Homo sapiens,Extracellular vesicles,1
+Pseudomonas aeruginosa,Pseudomonas aeruginosa,Outer membrane vesicles,3
+Pseudomonas aeruginosa ,Pseudomonas aeruginosa,Exosomes/Membrane vesicles,1
+Pseudomonas aeruginosa ,Pseudomonas aeruginosa,Membrane vesicles,4
+Pseudomonas syringae ,Pseudomonas syringae,Membrane vesicles,1
+Pulmonary artery endothelial cells ,Homo sapiens,Exosomes,3
+Red blood cells,Homo sapiens,Microvesicles,1
+Red blood cells,Homo sapiens,Microvesicles/Nanovesicles,6
+Renal proximal tubule cells,Homo sapiens,Exosomes,2
+Reticulocytes,Cavia porcellus,Exosomes,1
+Reticulocytes,Mus musculus,Exosomes,1
+Reticulocytes,Ovis aries,Exosomes,2
+Reticulocytes,Rattus norvegicus,Exosomes,10
+Retinal endothelial cells,Homo sapiens,Exomeres,1
+Retinal endothelial cells,Homo sapiens,Small extracellular vesicles,1
+Retinal endothelial cells,Homo sapiens,Supermeres,1
+Retinal glial cells,Rattus norvegicus,Exosomes,1
+Retinal pigment epithelial cells,Homo sapiens,Exosomes,2
+Retinal pigment epithelial cells,Homo sapiens,Small extracellular vesicles,32
+Saccharomyces cerevisiae,Saccharomyces cerevisiae,Extracellular vesicles,16
+Saliva,Homo sapiens,Exosomes,10
+Saliva,Homo sapiens,Exosomes/Membrane vesicles,1
+Saliva,Homo sapiens,Exosomes/Microvesicles,1
+Saliva,Homo sapiens,Extracellular vesicles,8
+Saliva,Ixodes ricinus,Extracellular vesicles,1
+Salivary glands,Ixodes scapularis,Extracellular vesicles,2
+Schwann cells,Mus musculus,Exosomes,2
+Schwann cells,Rattus norvegicus,Exosomes,1
+Seminal fluid,Homo sapiens,Exosomes/Prostasomes,1
+Seminal fluid,Homo sapiens,Microvesicles,3
+Seminal fluid,Homo sapiens,Prostasomes,3
+Seminal plasma,Bos taurus,Prostasomes,1
+Seminal plasma,Homo sapiens,Prostasomes,1
+Seminal plasma,Ovis aries,Extracellular vesicles,2
+Seminal plasma,Sus scrofa,Exosomes,1
+Seminal plasma ,Homo sapiens,Prostasomes,1
+Serum,Bos taurus,Exosomes,2
+Serum,Capra hircus,Exosomes,1
+Serum,Equus caballus ,Exosomes,2
+Serum,Homo sapiens,Exosomes,64
+Serum,Homo sapiens,Exosomes/Microvesicles,2
+Serum,Homo sapiens,Extracellular vesicles,36
+Serum,Homo sapiens,Microparticles,1
+Serum,Homo sapiens,Microvesicles,4
+Serum,Homo sapiens,Small extracellular vesicles,4
+Serum,Mus musculus,Exosomes,9
+Serum,Mus musculus,Extracellular vesicles,12
+Serum,Mus musculus,Extracellular vesicles ,2
+Serum,Rattus norvegicus,Exosomes,1
+Serum,Rattus norvegicus,Extracellular vesicles,4
+Serum,Rattus norvegicus,Microvesicles,2
+Skeletal tissue,Homo sapiens,Prostasomes,1
+Smooth muscle cells,Homo sapiens,Extracellular vesicles,2
+Spinach,Spinacia oleracea,Nanovesicles,1
+Squamous carcinoma cells,Homo sapiens,Exosomes,1
+Squamous carcinoma cells,Homo sapiens,Extracellular vesicles,4
+Staphylococcus aureus,Staphylococcus aureus,Extracellular vesicles,4
+Staphylococcus aureus ,Staphylococcus aureus,Membrane vesicles,1
+Staphylococcus aureus ,Staphylococcus aureus,Membrane vesicles/Nanovesicles,1
+Stomach cancer cells,Homo sapiens,Exosomes,2
+Stromal vascular fraction,Homo sapiens,Extracellular vesicles,1
+Stromal vascular fraction,Mus musculus,Exosomes,3
+Synovial fluid,Homo sapiens,Extracellular vesicles,2
+Synovial fluid,Homo sapiens,Microvesicles,3
+Synovial fluid,Mus musculus,Exosomes,2
+Synovial mesenchymal stem cells,Homo sapiens,Exosomes,1
+T cells,Homo sapiens,Apoptotic bodies,5
+T cells,Homo sapiens,Exosomes,22
+T cells,Homo sapiens,Microparticles,2
+T cells,Homo sapiens,Microvesicles,13
+T cells,Homo sapiens,Microvesicles/Apoptotic bodies,3
+T cells,Homo sapiens,Small extracellular vesicles,4
+T cells,Mus musculus,Exosomes,2
+T lymphoblast,Homo sapiens,Apoptotic bodies,5
+T lymphocytes,Homo sapiens,Exosomes,1
+T-cell lymphoma cells,Mus musculus,Small extracellular vesicles,1
+Tabecular meshwork cells,Homo sapiens,Exosomes,1
+Testicular cancer cells,Homo sapiens,Microvesicles,1
+Thymus,Homo sapiens,Exosomes,1
+Thymus,Mus musculus,Apoptotic bodies,1
+Thymus,Mus musculus,Microvesicles,1
+Trachea,Gallus gallus,Extracellular vesicles,3
+Tracheobronchial cells,Homo sapiens,Exosomes,1
+Transitional carcinoma cells,Homo sapiens,Extracellular vesicles,2
+Transitional papilloma cells,Homo sapiens,Extracellular vesicles,1
+Trichomonas vaginalis ,Trichomonas vaginalis,Exosomes/Microvesicles,1
+Trophoblast cells,Homo sapiens,Exosomes,1
+Tumoral mast cells,Rattus norvegicus,Exosomes,1
+Umbilical vein endothelial cells,Homo sapiens,Extracellular vesicles,1
+Umblical cord mesenchymal stem cells,Homo sapiens,Microvesicles,8
+Urine,Homo sapiens,Exosomes,51
+Urine,Homo sapiens,Exosomes/Membrane particles,1
+Urine,Homo sapiens,Exosomes/Membrane vesicles,4
+Urine,Homo sapiens,Exosomes/Microvesicles,3
+Urine,Homo sapiens,Exosomes/Nanovesicles,2
+Urine,Homo sapiens,Extracellular vesicles,41
+Urine,Homo sapiens,Microparticles,2
+Urine,Homo sapiens,Microvesicles,4
+Urine,Mus musculus,Exosomes,1
+Urine,Rattus norvegicus,Exosomes,3
+Urine,Rattus norvegicus,Microvesicles,1
+Urine ,Homo sapiens,Exosomes,3
+Urothelial cells,Homo sapiens,Extracellular vesicles,2
+Uterine luminal fluid,Ovis aries,Extracellular vesicles,10
+Valvular interstitial cells,Homo sapiens,Extracellular vesicles,2
+Vascular endothelial cells,Homo sapiens,Extracellular vesicles,4
+Vascular smooth muscle cells,Homo sapiens,Large extracellular vesicles,4
+Vascular smooth muscle cells,Homo sapiens,Medium extracellular vesicles,4
+Vascular smooth muscle cells,Homo sapiens,Small extracellular vesicles,4
+Vasculature lavage fluid,Mus musculus,Extracellular vesicles,18
+Vitreous,Bos taurus,Extracellular vesicles,1
+White adipose tissue,Mus musculus,Exosomes,2
+Wound fluid,Homo sapiens,Extracellular vesicles,2
+adipocytes,Mus musculus,Exosomes,4

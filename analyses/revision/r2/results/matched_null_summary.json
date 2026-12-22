@@ -1,0 +1,26 @@
+{
+ "case_genes_matched": 26,
+ "case_genes_without_both_annotations": [],
+ "strata": "no records, or 20 quantiles of disease-literature publications x no records, or 5 quantiles of pathway memberships",
+ "iterations_disease": 1000,
+ "iterations_pathway": 200,
+ "case_median_pubs": 13.0,
+ "null_median_pubs_of_sampled_genes": 13.0,
+ "observed": {
+  "alzheimer_disease_rank": 1,
+  "neurodegenerative_row_share": 0.5284,
+  "significant_pathways": 218,
+  "alzheimer_pathway_rank": 9
+ },
+ "null": {
+  "sets_with_alzheimer_term_in_top10": 0.002,
+  "sets_with_alzheimer_rank_at_or_above_observed": 0.0,
+  "alzheimer_rank_median": 109.0,
+  "neuro_share_median": 0.0022,
+  "neuro_share_95th": 0.0873,
+  "sets_with_neuro_share_at_or_above_observed": 0.0,
+  "significant_pathways_median": 2.0,
+  "sets_with_significant_pathways_at_or_above_observed": 0.0,
+  "sets_with_any_significant_alzheimer_pathway": 0.015
+ }
+}

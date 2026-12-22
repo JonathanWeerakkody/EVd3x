@@ -1,0 +1,648 @@
+Molecule_Standard_ID	PubMed_ID	Source_Database	Sample_Type	Isolation_Method	Detection_Method	Original_Evidence_ID	Reported_Species	Source_Particle_Label	In_current_human_view
+ENSG00000064393	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	HIPK2	Homo sapiens	Microvesicles	Yes
+ENSG00000064393	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	HIPK2	Homo sapiens	Microvesicles	Yes
+ENSG00000064393	26027894	ExoCarta	Endothelial cells	Differential ultracentrifugation|Sucrose density gradient	Small RNA sequencing (Illumina HiSeq 2000 (Solexa)	HIPK2	Homo sapiens		Yes
+ENSG00000074181	26054723	ExoCarta	Hepatocytes	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	RNA Sequencing	NOTCH3	Homo sapiens		Yes
+ENSG00000080815	19389847	Vesiclepedia	Mesenchymal stem cells		Microarray	PSEN1	Homo sapiens	Microvesicles	Yes
+ENSG00000080815	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	PSEN1	Homo sapiens	Microvesicles	Yes
+ENSG00000094916	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	CBX5	Homo sapiens	Microvesicles	Yes
+ENSG00000094916	26027894	ExoCarta	Endothelial cells	Differential ultracentrifugation|Sucrose density gradient	Small RNA sequencing (Illumina HiSeq 2000 (Solexa)	CBX5	Homo sapiens		Yes
+ENSG00000099942	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	CRKL	Homo sapiens	Microvesicles	Yes
+ENSG00000102908	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	NFAT5	Homo sapiens	Microvesicles	Yes
+ENSG00000105810	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	CDK6	Homo sapiens	Microvesicles	Yes
+ENSG00000105810	26027894	ExoCarta	Endothelial cells	Differential ultracentrifugation|Sucrose density gradient	Small RNA sequencing (Illumina HiSeq 2000 (Solexa)	CDK6	Homo sapiens		Yes
+ENSG00000115977	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	AAK1	Homo sapiens	Microvesicles	Yes
+ENSG00000117139	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	KDM5B	Homo sapiens	Microvesicles	Yes
+ENSG00000117139	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	KDM5B	Homo sapiens	Microvesicles	Yes
+ENSG00000130203	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	APOE	Homo sapiens	Microvesicles	Yes
+ENSG00000130203	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	APOE	Homo sapiens	Microvesicles	Yes
+ENSG00000132964	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	RT-PCR|Microarray [Illumina]	CDK8	Homo sapiens	Microvesicles	Yes
+ENSG00000134250	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	NOTCH2	Homo sapiens	Microvesicles	Yes
+ENSG00000134250	19389847	Vesiclepedia	Mesenchymal stem cells		Microarray	NOTCH2	Homo sapiens	Microvesicles	Yes
+ENSG00000134250	26027894	ExoCarta	Endothelial cells	Differential ultracentrifugation|Sucrose density gradient	Small RNA sequencing (Illumina HiSeq 2000 (Solexa)	NOTCH2	Homo sapiens		Yes
+ENSG00000134250	26054723	ExoCarta	Hepatocytes	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	RNA Sequencing	NOTCH2	Homo sapiens		Yes
+ENSG00000142192	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	APP	Homo sapiens	Microvesicles	Yes
+ENSG00000142192	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	APP	Homo sapiens	Microvesicles	Yes
+ENSG00000142192	26054723	ExoCarta	Hepatocellular carcinoma cells	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	RNA Sequencing	APP	Homo sapiens		Yes
+ENSG00000143801	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	PSEN2	Homo sapiens	Microvesicles	Yes
+ENSG00000143801	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	PSEN2	Homo sapiens	Microvesicles	Yes
+ENSG00000148400	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	NOTCH1	Homo sapiens	Microvesicles	Yes
+ENSG00000160991	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	ORAI2	Homo sapiens	Microvesicles	Yes
+ENSG00000168036	17536014	Vesiclepedia	Endothelial cells	Differential centrifugation|Ultracentrifugation|FACS	RT-PCR	CTNNB1	Homo sapiens	Microvesicles	Yes
+ENSG00000168036	19389847	Vesiclepedia	Mesenchymal stem cells		Microarray	CTNNB1	Homo sapiens	Microvesicles	Yes
+ENSG00000168036	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	CTNNB1	Homo sapiens	Microvesicles	Yes
+ENSG00000169047	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	IRS1	Homo sapiens	Microvesicles	Yes
+ENSG00000169047	26054723	ExoCarta	Hepatocellular carcinoma cells	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	RNA Sequencing	IRS1	Homo sapiens		Yes
+ENSG00000169118	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	CSNK1G1	Homo sapiens	Microvesicles	Yes
+ENSG00000169967	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	MAP3K2	Homo sapiens	Microvesicles	Yes
+ENSG00000183723	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	CMTM4	Homo sapiens	Microvesicles	Yes
+ENSG00000183723	19389847	Vesiclepedia	Mesenchymal stem cells		Microarray	CMTM4	Homo sapiens	Microvesicles	Yes
+ENSG00000183723	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	CMTM4	Homo sapiens	Microvesicles	Yes
+ENSG00000186318	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	BACE1	Homo sapiens	Microvesicles	Yes
+ENSG00000186318	19389847	Vesiclepedia	Mesenchymal stem cells		Microarray	BACE1	Homo sapiens	Microvesicles	Yes
+ENSG00000186318	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	BACE1	Homo sapiens	Microvesicles	Yes
+ENSG00000272886	19011622	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	DCP1A	Homo sapiens	Microvesicles	Yes
+ENSG00000272886	19930720	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultrafiltration|OptiPrep density gradient	Microarray [Illumina]	DCP1A	Homo sapiens	Microvesicles	Yes
+MIMAT0000104	0	Vesiclepedia	Serum	ExoEasy	RNA sequencing	hsa-miR-107	Homo sapiens	Exosomes	Yes
+MIMAT0000104	27780738	Vesiclepedia	Cerebrospinal fluid	Differential centrifugation|Ultracentrifugation	 Next generation sequencing	hsa-miR-107	Homo sapiens	Exosomes	Yes
+MIMAT0000104	27780738	Vesiclepedia	Serum	Differential centrifugation|Ultracentrifugation	 Next generation sequencing	hsa-miR-107	Homo sapiens	Exosomes	Yes
+MIMAT0000104	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	RNA sequencing	hsa-miR-107	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+MIMAT0000104	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	RNA sequencing	hsa-miR-107	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+MIMAT0000104	36455873	ExoCarta, Vesiclepedia	Plasma	Differential centrifugation|Filtration|Ultracentrifugation	RNA sequencing	hsa-miR-107	Homo sapiens	Exosomes	Yes
+MIMAT0005829	25053844	Vesiclepedia	Neuroblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Microarray	hsa-miR-1184	Homo sapiens	Exosomes	Yes
+MIMAT0019761	27780738	Vesiclepedia	Serum	Differential centrifugation|Ultracentrifugation	 Next generation sequencing	hsa-miR-4677-3p	Homo sapiens	Exosomes	Yes
+MIMAT0019761	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	RNA sequencing	hsa-miR-4677-3p	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+MIMAT0019761	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	RNA sequencing	hsa-miR-4677-3p	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+MIMAT0019761	36455873	ExoCarta, Vesiclepedia	Plasma	Differential centrifugation|Filtration|Ultracentrifugation	RNA sequencing	hsa-miR-4677-3p	Homo sapiens	Exosomes	Yes
+MIMAT0019864	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	RNA sequencing	hsa-miR-3064-5p	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+MIMAT0019864	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	RNA sequencing	hsa-miR-3064-5p	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+MIMAT0019864	36455873	ExoCarta, Vesiclepedia	Plasma	Differential centrifugation|Filtration|Ultracentrifugation	RNA sequencing	hsa-miR-3064-5p	Homo sapiens	Exosomes	Yes
+P02649	0	SVAtlas	Bladder	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Blood vessel	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Brain	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	ECM	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Esophague	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Fat	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Gastric juice	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Heart	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Kidney	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Large intestine	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Liver	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Lung	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	ExoCarta, Vesiclepedia	Mesenchymal stem cells	HPLC	Mass spectrometry [LTQ-FT Ultra]	APOE	Homo sapiens	Exosomes	Yes
+P02649	0	SVAtlas	Muscle	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	PBS	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Serum	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Small intestine	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Spleen	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	Stomach	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	bone_marrow	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	intestinal juice	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	lymph	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	plasma	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	saliva	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	tear	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	0	SVAtlas	urine	Ultracentrifugation/affinity capture	PBA	APOE	Unresolved		Yes
+P02649	16212402	Vesiclepedia	Platelets		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	17641064	ExoCarta, Vesiclepedia	Breast milk	Differential centrifugation|Filtration|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	18346024	Vesiclepedia	Red blood cells		Mass spectrometry	APOE	Homo sapiens	Microvesicles/Nanovesicles	Yes
+P02649	18373357	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	19028452	Vesiclepedia	Plasma	Filtration|Size exclusion chromatography|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	19028452	ExoCarta	Plasma	Filtration|Size exclusion|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	19056867	ExoCarta, Vesiclepedia	Urine	Differential centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	19369228	Vesiclepedia	Endothelial cells		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	19530224	ExoCarta	Keratinocytes	Differential centrifugation|Filtration|Sucrose cushion|Filtration	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	19530224	Vesiclepedia	Keratinocytes		Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	19548909	Vesiclepedia	Monocytes		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	20031610	Vesiclepedia	Carotid atherosclerotic plaques		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	20031610	Vesiclepedia	Carotid atherosclerotic plaques		Proton Nucelar Magnetic Resonance Spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	20156641	Vesiclepedia	Plasma		Mass spectrometry	APOE	Homo sapiens	Membrane vesicles/Microparticles	Yes
+P02649	20458337	ExoCarta, Vesiclepedia	B cells	Differential centrifugation|Sucrose density gradient|Immunobeads (MHC Class II)	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	21595033	ExoCarta	Urine	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	21595033	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	21630462	Vesiclepedia	Ascites	Differential centrifugation|Sucrose density gradient|OptiPrep density gradient	Mass spectrometry [LTQ]	APOE	Homo sapiens	Microvesicles	Yes
+P02649	22106071	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P02649	22329422	Vesiclepedia	Plasma		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	22635005	ExoCarta	Melanoma cells	Differential centrifugation|Filtration|Sucrose cushion	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	22635005	Vesiclepedia	Melanoma cells		Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	22711894	Vesiclepedia	Macrophage	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes; Microvesicles/Exosomes	Yes
+P02649	23000592	Vesiclepedia	Neonatal myoblast cells		Mass spectrometry	APOE	Homo sapiens	Microvesicles/Nanovesicles	Yes
+P02649	23056467	Vesiclepedia	Plasma		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	23082778	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P02649	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	23376485	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P02649	23463506	Vesiclepedia	T cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Mixed experiment metadata	Exosomes	Yes
+P02649	23533145	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Exosomes/Microvesicles	Yes
+P02649	23585443	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	APOE	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P02649	23585444	Vesiclepedia	Malignant pleural effusions		Mass spectrometry	APOE	Homo sapiens	Exosomes/Microvesicles/Ectosomes/Microparticles	Yes
+P02649	23660474	Vesiclepedia	Neutrophils		Mass spectrometry	APOE	Homo sapiens	Microparticles	Yes
+P02649	23818640	Vesiclepedia	B cells		Mass spectrometry	APOE	Homo sapiens	Exosomes/Microvesicles/Oncosomes/Microparticles	Yes
+P02649	23844026	ExoCarta	Thymus	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	23844026	Vesiclepedia	Thymus		Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	23861904	Vesiclepedia	Placental mesenchymal stem cells	Differential centrifugation|Ultracentrifugation|Ultrafiltration|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	23886663	Vesiclepedia	Urine		Mass spectrometry	APOE	Homo sapiens	Exosomes/Microvesicles	Yes
+P02649	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	APOE	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+P02649	24069378	Vesiclepedia	Neuroblastoma cells		Mass spectrometry	APOE	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P02649	24115447	Vesiclepedia	Plasma	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry [Orbitrap Velos]	APOE	Homo sapiens	Exosomes	Yes
+P02649	24115447	Vesiclepedia	Plasma	Differential centrifugation|Filtration|Ultracentrifugation|Immunoaffinity (EpCAM)	Mass spectrometry [Orbitrap Velos]	APOE	Homo sapiens	Exosomes	Yes
+P02649	24218614	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	24347249	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|ExoQuick	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	24400796	Vesiclepedia	Aqueous humor 	ExoQuick	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	24939845	Vesiclepedia	Leukemia cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25053844	Vesiclepedia	Neuroblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25157233	Vesiclepedia	Placenta	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25157233	Vesiclepedia	Placenta choriocarcinoma cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25261722	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25332113	ExoCarta	Platelets	Differential centrifugation|Filtration|Ultracentrifugation|Optiprep density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	25471207	Vesiclepedia	Urine	Differential centrifugation|Hydrostatic filtration dialysis|Ultrafiltration	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25483805	Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25776846	Vesiclepedia	Epithelial cells 	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25802036	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25844599	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	25844599	ExoCarta	Prostate cancer cells	Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	25950383	ExoCarta	Melanoma cells	Differential centrifugation|Unltracentrifugation|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	26054723	ExoCarta	Hepatocellular carcinoma cells	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	26054723	ExoCarta	Hepatocytes	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APOE	Homo sapiens		Yes
+P02649	26100252	Vesiclepedia	Chronic lymphocytic leukemia cells	Differential centrifugation|Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P02649	26154623	Vesiclepedia	Plasma	Exo-spin	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	26154623	Vesiclepedia	Plasma	Size exclusion chromatography 	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	26378940	Vesiclepedia	Breast cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ ORBITRAP]	APOE	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P02649	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ]	APOE	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P02649	27601599	Vesiclepedia	Breast milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27601599	Vesiclepedia	Breast milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry  [LTQ-Orbitrap Elite, Q-Exactive]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	27894104	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	28842968	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles; Microvesicles	Yes
+P02649	28881726	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	29127410	Vesiclepedia	Bronchial epithelial cells	Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	29127410	Vesiclepedia	Bronchial epithelial cells	Ultrafiltration|Size exclusion chromatography	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	29148239	Vesiclepedia	Umblical cord mesenchymal stem cells	Differential centrifugation|Ultracentrifugation|Sonication|Filtration	Mass spectrometry	APOE	Homo sapiens	Microvesicles	Yes
+P02649	29188495	Vesiclepedia	Cerebrospinal fluid	Differential centrifugation|Ultracentrifugation|Sonication|Filtration	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	30006486	Vesiclepedia	Astrocytoma cells	Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	30863515	Vesiclepedia	Lung epithelial cells	Centrifugal ultrafiltration|Size exclusion chromatography	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	32487994	Vesiclepedia	Plasma	Centrifugation|Size exclusion chromatography	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	32938681	Vesiclepedia	Smooth muscle cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	32938681	Vesiclepedia	Valvular interstitial cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	34282141	Vesiclepedia	Cervical cancer cells	Centrifugal ultrafiltration|Immunoaffinity capture	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P02649	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	Mass spectrometry	APOE	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P02649	34887515	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+P02649	35058437	Vesiclepedia	Plasma	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	APOE	Homo sapiens	Extracellular vesicles	Yes
+P02649	35931686	ExoCarta, Vesiclepedia	Chondrocytes	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Small extracellular vesicles	Yes
+P02649	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Homo sapiens	Exosomes	Yes
+P05067	0	ExoCarta, Vesiclepedia	Mesenchymal stem cells	HPLC	Mass spectrometry [LTQ-FT Ultra]	APP	Homo sapiens	Exosomes	Yes
+P05067	19199708	ExoCarta, Vesiclepedia	Saliva	Differential centrifugation	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	19530224	ExoCarta	Keratinocytes	Differential centrifugation|Filtration|Sucrose cushion|Filtration	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	19530224	Vesiclepedia	Keratinocytes		Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	22106071	Vesiclepedia	Urine		Mass spectrometry	APP	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P05067	22723089	ExoCarta, Vesiclepedia	Prostate cancer cells	Sucrose density gradient	Mass spectrometry [QTOF]	APP	Homo sapiens	Exosomes; Exosomes/Membrane vesicles/Microvesicles	Yes
+P05067	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	23056467	Vesiclepedia	Plasma		Mass spectrometry	APP	Homo sapiens	Microparticles	Yes
+P05067	23161513	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	23161513	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	23230278	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	APP	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles	Yes
+P05067	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	23376485	Vesiclepedia	Urine		Mass spectrometry	APP	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P05067	23436686	Vesiclepedia	Endothelial cells		Mass spectrometry	APP	Homo sapiens	Membrane vesicles/Extracellular vesicles	Yes
+P05067	23585443	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	APP	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P05067	23601281	Vesiclepedia	Platelets		Mass spectrometry	APP	Homo sapiens	Microparticles	Yes
+P05067	24009881	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	APP	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles/Ectosomes	Yes
+P05067	24218614	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	24371517	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	24400796	Vesiclepedia	Aqueous humor 	ExoQuick	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	24400796	Vesiclepedia	Retinal pigment epithelial cells	ExoQuick	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	25261722	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	25503107	Vesiclepedia	Breast cancer cells	Ultracentrifugation|Filtration|Density gradient centrifugation	Mass spectrometry	APP	Homo sapiens	Microvesicles	Yes
+P05067	25844599	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	25844599	ExoCarta	Prostate cancer cells	Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	25857301	ExoCarta	Prostate cancer cells 	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	25944692	ExoCarta	Neuroblastoma cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	26054723	ExoCarta	Hepatocellular carcinoma cells	Differential centrifugation|Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	APP	Homo sapiens		Yes
+P05067	27770278	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Filtration|Density gradient centrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	27894104	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	29127410	Vesiclepedia	Bronchial epithelial cells	Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	29127410	Vesiclepedia	Bronchial epithelial cells	Ultrafiltration|Size exclusion chromatography	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	30863515	Vesiclepedia	Lung epithelial cells	Centrifugal ultrafiltration|Size exclusion chromatography	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	32487994	Vesiclepedia	Plasma	Centrifugation|Size exclusion chromatography	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	32938681	Vesiclepedia	Smooth muscle cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	32938681	Vesiclepedia	Valvular interstitial cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	33893753	Vesiclepedia	Fibroblasts	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	APP	Mixed experiment metadata	Exosomes	Yes
+P05067	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	APP	Mixed experiment metadata	Exosomes	Yes
+P05067	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	APP	Homo sapiens	Exosomes	Yes
+P05067	34282141	Vesiclepedia	Cervical cancer cells	Centrifugal ultrafiltration|Immunoaffinity capture	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P05067	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Western blotting	APP	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P05067	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	Western blotting	APP	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P05067	35058437	Vesiclepedia	Plasma	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	35333565	ExoCarta, Vesiclepedia	Retinal pigment epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Small extracellular vesicles	Yes
+P05067	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	APP	Homo sapiens	Extracellular vesicles	Yes
+P05067	35931686	ExoCarta, Vesiclepedia	Chondrocytes	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APP	Homo sapiens	Small extracellular vesicles	Yes
+P05067	36515353	Vesiclepedia	Plasma	ExoQuick Kit|Centrifugation	ELISA	APP	Homo sapiens	Extracellular vesicles	Yes
+P10636	22106071	Vesiclepedia	Urine		Mass spectrometry	MAPT	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P10636	25503107	Vesiclepedia	Breast cancer cells	Ultracentrifugation|Filtration|Density gradient centrifugation	Mass spectrometry	MAPT	Homo sapiens	Microvesicles	Yes
+P10636	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	MAPT	Homo sapiens	Extracellular vesicles	Yes
+P10636	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	MAPT	Homo sapiens	Extracellular vesicles	Yes
+P10636	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	MAPT	Homo sapiens	Extracellular vesicles	Yes
+P10636	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	MAPT	Homo sapiens	Extracellular vesicles	Yes
+P10636	36515353	Vesiclepedia	Plasma	ExoQuick Kit|Centrifugation	ELISA	MAPT	Homo sapiens	Extracellular vesicles	Yes
+P35222	0	ExoCarta, Vesiclepedia	Mesenchymal stem cells	HPLC	Mass spectrometry [LTQ-FT Ultra]	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	17956143	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Sucrose density gradient|Diafiltration	Mass spectrometry|Western blotting	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	19199708	ExoCarta, Vesiclepedia	Saliva	Differential centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	20224111	ExoCarta, Vesiclepedia	Bladder cancer cells	Differential centrifugation|Sucrose density gradient	Mass spectrometry|Western blotting	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	21515422	Vesiclepedia	Osteosarcoma cells		Mass spectrometry	CTNNB1	Homo sapiens	Matrix vesicles	Yes
+P35222	21630462	Vesiclepedia	Ascites	Differential centrifugation|Sucrose density gradient|OptiPrep density gradient	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Microvesicles	Yes
+P35222	21630462	Vesiclepedia	Ascites	Differential centrifugation|Sucrose density gradient|OptiPrep density gradient	Western blotting	CTNNB1	Homo sapiens	Microvesicles	Yes
+P35222	22030351	Vesiclepedia	Prostate cancer cells	Differential centrifugation	Mass spectrometry [Q-TOF]	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	22106071	Vesiclepedia	Urine		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P35222	22148876	Vesiclepedia	Mesenchymal stem cells 	Differential centrifugation|Ultrafiltration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry[Q-TOF]	CTNNB1	Homo sapiens	Microvesicles	Yes
+P35222	22285593	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Immunoaffinity (EpCAM)|Ultracentrifugation	Mass spectrometry [Orbitrap]	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	22285593	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry [Orbitrap]	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	22740476	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	22740476	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	23000592	Vesiclepedia	Neonatal myoblast cells		Mass spectrometry	CTNNB1	Homo sapiens	Microvesicles/Nanovesicles	Yes
+P35222	23230278	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles	Yes
+P35222	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	23436686	Vesiclepedia	Endothelial cells		Mass spectrometry	CTNNB1	Homo sapiens	Membrane vesicles/Extracellular vesicles	Yes
+P35222	23463506	Vesiclepedia	T cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Mixed experiment metadata	Exosomes	Yes
+P35222	23585443	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P35222	23585444	Vesiclepedia	Malignant pleural effusions		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes/Microvesicles/Ectosomes/Microparticles	Yes
+P35222	24009881	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles/Ectosomes	Yes
+P35222	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	CTNNB1	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+P35222	24347249	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|ExoQuick	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	24371517	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	24391718	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	24391718	Vesiclepedia	Prostate epithelial cells 	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	25102470	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	25138791	Vesiclepedia	Urine	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	25265333	ExoCarta	Liver cancer cells	Differential centrifugation|Ultracentrifugation	Western blotting	CTNNB1	Homo sapiens		Yes
+P35222	25332113	ExoCarta	Platelets	Differential centrifugation|Filtration|Ultracentrifugation|Optiprep density gradient	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	25359493	Vesiclepedia	Osteoblasts	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Matrix vesicles	Yes
+P35222	25776846	Vesiclepedia	Epithelial cells 	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	25802036	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	25844599	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	25844599	ExoCarta	Prostate cancer cells	Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	25890246	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration|Sequential centrifugal ultrafiltration|Centrifugal concentration	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	25890246	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Centrifugal concentration	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	25944692	ExoCarta	Neuroblastoma cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	25950383	ExoCarta	Melanoma cells	Differential centrifugation|Unltracentrifugation|Sucrose density gradient	Mass spectrometry|Western blotting	CTNNB1	Homo sapiens		Yes
+P35222	26272980	Vesiclepedia	Seminal plasma 	Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Prostasomes	Yes
+P35222	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ ORBITRAP]	CTNNB1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P35222	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P35222	27601599	Vesiclepedia	Breast milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27601599	Vesiclepedia	Breast milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry  [LTQ-Orbitrap Elite, Q-Exactive]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	28842968	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles; Microvesicles	Yes
+P35222	28881726	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	29148239	Vesiclepedia	Umblical cord mesenchymal stem cells	Differential centrifugation|Ultracentrifugation|Sonication|Filtration	Mass spectrometry	CTNNB1	Homo sapiens	Microvesicles	Yes
+P35222	29207636	Vesiclepedia	Urothelial cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	29937354	Vesiclepedia	Glioblastoma cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes; Microvesicles	Yes
+P35222	30006486	Vesiclepedia	Astrocytoma cells	Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	31819794	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|OptiPrep density gradient centrifugation|Ultracentrifugation	Western blotting	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	31819794	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	31819794	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Western blotting	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	32938681	Vesiclepedia	Smooth muscle cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	32938681	Vesiclepedia	Valvular interstitial cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	33893753	Vesiclepedia	Fibroblasts	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	33991177	ExoCarta, Vesiclepedia	Gastric cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Large extracellular vesicles; Small extracellular vesicles	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Mixed experiment metadata	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CTNNB1	Mixed experiment metadata	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CTNNB1	Mixed experiment metadata	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Foreskin fibroblasts	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Lymphoma cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Mammary cancer-associated fibroblasts	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Monocytic leukemia cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Normal mammary epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta	Pancreatic duct epithalial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens		Yes
+P35222	34108659	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	Pluripotent stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34108659	ExoCarta, Vesiclepedia	T lymphocytes	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	34282141	Vesiclepedia	Cervical cancer cells	Centrifugal ultrafiltration|Immunoaffinity capture	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P35222	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P35222	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	35931686	ExoCarta, Vesiclepedia	Chondrocytes	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Small extracellular vesicles	Yes
+P35222	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Exosomes	Yes
+P35222	36706192	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35222	36706192	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation	Mass spectrometry	CTNNB1	Homo sapiens	Extracellular vesicles	Yes
+P35568	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	IRS1	Homo sapiens	Exosomes	Yes
+P35568	36515353	Vesiclepedia	Plasma	ExoQuick Kit|Centrifugation	ELISA	IRS1	Homo sapiens	Extracellular vesicles	Yes
+P45973	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CBX5	Homo sapiens		Yes
+P45973	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	23844026	ExoCarta	Thymus	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens		Yes
+P45973	23844026	Vesiclepedia	Thymus		Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CBX5	Homo sapiens	Extracellular vesicles	Yes
+P45973	33661579	Vesiclepedia	T lymphoblast	Differential centrifugation	Mass spectrometry	CBX5	Homo sapiens	Apoptotic bodies	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Mixed experiment metadata	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CBX5	Mixed experiment metadata	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CBX5	Mixed experiment metadata	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Foreskin fibroblasts	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Lymphoma cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Mammary cancer-associated fibroblasts	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Monocytic leukemia cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Normal mammary epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta	Pancreatic duct epithalial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens		Yes
+P45973	34108659	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	Pluripotent stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34108659	ExoCarta, Vesiclepedia	T lymphocytes	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exosomes	Yes
+P45973	34887515	Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+P45973	34887515	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	CBX5	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+P46109	16212402	Vesiclepedia	Platelets		Mass spectrometry	CRKL	Homo sapiens	Microparticles	Yes
+P46109	22106071	Vesiclepedia	Urine		Mass spectrometry	CRKL	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P46109	23056467	Vesiclepedia	Plasma		Mass spectrometry	CRKL	Homo sapiens	Microparticles	Yes
+P46109	23161513	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration	Mass spectrometry	CRKL	Homo sapiens		Yes
+P46109	23161513	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	CRKL	Homo sapiens	Exosomes	Yes
+P46109	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CRKL	Homo sapiens		Yes
+P46109	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	CRKL	Homo sapiens	Exosomes	Yes
+P46109	23376485	Vesiclepedia	Urine		Mass spectrometry	CRKL	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P46109	23601281	Vesiclepedia	Platelets		Mass spectrometry	CRKL	Homo sapiens	Microparticles	Yes
+P46109	24009881	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	CRKL	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles/Ectosomes	Yes
+P46109	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	CRKL	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+P46109	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Exosomes	Yes
+P46109	25332113	ExoCarta	Platelets	Differential centrifugation|Filtration|Ultracentrifugation|Optiprep density gradient	Mass spectrometry	CRKL	Homo sapiens		Yes
+P46109	25844599	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CRKL	Homo sapiens	Exosomes	Yes
+P46109	25844599	ExoCarta	Prostate cancer cells	Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CRKL	Homo sapiens		Yes
+P46109	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	27894104	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	28842968	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Extracellular vesicles; Microvesicles	Yes
+P46109	29148239	Vesiclepedia	Umblical cord mesenchymal stem cells	Differential centrifugation|Ultracentrifugation|Sonication|Filtration	Mass spectrometry	CRKL	Homo sapiens	Microvesicles	Yes
+P46109	33661579	Vesiclepedia	T lymphoblast	Differential centrifugation	Mass spectrometry	CRKL	Homo sapiens	Apoptotic bodies	Yes
+P46109	33991177	ExoCarta, Vesiclepedia	Gastric cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Large extracellular vesicles; Small extracellular vesicles	Yes
+P46109	34887515	Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+P46109	34887515	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+P46109	35058437	Vesiclepedia	Plasma	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	CRKL	Homo sapiens	Extracellular vesicles	Yes
+P46109	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CRKL	Homo sapiens	Exosomes	Yes
+P46531	19837982	ExoCarta, Vesiclepedia	Colorectal cancer cells	Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	22285593	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Immunoaffinity (EpCAM)|Ultracentrifugation	Mass spectrometry [Orbitrap]	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	22285593	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry [Orbitrap]	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	23161513	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration	Mass spectrometry	NOTCH1	Homo sapiens		Yes
+P46531	23161513	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	NOTCH1	Homo sapiens		Yes
+P46531	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	23707955	Vesiclepedia	Seminal plasma	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	NOTCH1	Mixed experiment metadata	Prostasomes	Yes
+P46531	24009881	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	NOTCH1	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles/Ectosomes	Yes
+P46531	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	NOTCH1	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+P46531	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	NOTCH1	Homo sapiens	Exosomes	Yes
+P46531	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	28842968	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	NOTCH1	Homo sapiens	Extracellular vesicles; Microvesicles	Yes
+P46531	30006486	Vesiclepedia	Astrocytoma cells	Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	NOTCH1	Homo sapiens	Extracellular vesicles	Yes
+P46531	34887515	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	NOTCH1	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P46531	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	Mass spectrometry	NOTCH1	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+P49336	35333565	ExoCarta, Vesiclepedia	Retinal pigment epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CDK8	Homo sapiens	Small extracellular vesicles	Yes
+P49768	22106071	Vesiclepedia	Urine		Mass spectrometry	PSEN1	Homo sapiens	Exosomes/Membrane vesicles	Yes
+P49768	22285593	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Immunoaffinity (EpCAM)|Ultracentrifugation	Mass spectrometry [Orbitrap]	PSEN1	Homo sapiens	Exosomes	Yes
+P49768	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	PSEN1	Homo sapiens	Exosomes	Yes
+P49768	23230278	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	PSEN1	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles	Yes
+P49768	23707955	Vesiclepedia	Seminal plasma	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	PSEN1	Mixed experiment metadata	Prostasomes	Yes
+P49768	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	PSEN1	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+P49768	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN1	Homo sapiens	Exosomes	Yes
+P49768	25503107	Vesiclepedia	Breast cancer cells	Ultracentrifugation|Filtration|Density gradient centrifugation	Mass spectrometry	PSEN1	Homo sapiens	Microvesicles	Yes
+P49768	26100252	Vesiclepedia	Chronic lymphocytic leukemia cells	Differential centrifugation|Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	PSEN1	Homo sapiens	Exosomes	Yes
+P49768	26196085	Vesiclepedia	Urine	Differential centrifugation|Ultracentrifugation|Filtration	Mass spectrometry	PSEN1	Homo sapiens	Exosomes	Yes
+P49768	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|Immunobeads (CD63 FT)	Mass spectrometry [LTQ FUSION]	PSEN1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P49768	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|Immunobeads (CD81 FT)	Mass spectrometry [LTQ FUSION]	PSEN1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P49768	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+P49768	27601599	Vesiclepedia	Breast milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27601599	Vesiclepedia	Breast milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry  [LTQ-Orbitrap Elite, Q-Exactive]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	27894104	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	28842968	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN1	Homo sapiens	Extracellular vesicles; Microvesicles	Yes
+P49768	30006486	Vesiclepedia	Astrocytoma cells	Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	32938681	Vesiclepedia	Smooth muscle cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	32938681	Vesiclepedia	Valvular interstitial cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN1	Homo sapiens	Extracellular vesicles	Yes
+P49768	33991177	ExoCarta, Vesiclepedia	Gastric cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN1	Homo sapiens	Large extracellular vesicles; Small extracellular vesicles	Yes
+P49810	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN2	Homo sapiens	Exosomes	Yes
+P49810	35333565	ExoCarta, Vesiclepedia	Retinal pigment epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	PSEN2	Homo sapiens	Small extracellular vesicles	Yes
+Q00534	22106071	Vesiclepedia	Urine		Mass spectrometry	CDK6	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q00534	24069378	Vesiclepedia	Neuroblastoma cells		Mass spectrometry	CDK6	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q00534	25844599	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CDK6	Homo sapiens	Exosomes	Yes
+Q00534	25844599	ExoCarta	Prostate cancer cells	Filtration|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CDK6	Homo sapiens		Yes
+Q00534	25944692	ExoCarta	Neuroblastoma cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry	CDK6	Homo sapiens		Yes
+Q00534	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CDK6	Homo sapiens	Extracellular vesicles	Yes
+Q00534	28811610	Vesiclepedia	T cells	Differential centrifugation|Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CDK6	Homo sapiens	Apoptotic bodies; Exosomes; Microvesicles; Microvesicles/Apoptotic bodies	Yes
+Q00534	33661579	Vesiclepedia	T lymphoblast	Differential centrifugation	Mass spectrometry	CDK6	Homo sapiens	Apoptotic bodies	Yes
+Q00534	33991177	ExoCarta, Vesiclepedia	Gastric cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CDK6	Homo sapiens	Large extracellular vesicles; Small extracellular vesicles	Yes
+Q00534	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CDK6	Mixed experiment metadata	Exosomes	Yes
+Q00534	34108659	ExoCarta, Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CDK6	Mixed experiment metadata	Exosomes	Yes
+Q00534	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CDK6	Homo sapiens	Exosomes	Yes
+Q00534	34108659	ExoCarta, Vesiclepedia	Embryonic kidney cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CDK6	Homo sapiens	Exosomes	Yes
+Q00534	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|OptiPrep density gradient centrifugation 	Mass spectrometry	CDK6	Homo sapiens	Exosomes	Yes
+Q00534	34108659	ExoCarta, Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation|Size exclusion chromatography	Mass spectrometry	CDK6	Homo sapiens	Exosomes	Yes
+Q04721	22106071	Vesiclepedia	Urine		Mass spectrometry	NOTCH2	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q04721	22148876	Vesiclepedia	Mesenchymal stem cells 	Differential centrifugation|Ultrafiltration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry[Q-TOF]	NOTCH2	Homo sapiens	Microvesicles	Yes
+Q04721	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	NOTCH2	Homo sapiens	Exosomes	Yes
+Q04721	23000592	Vesiclepedia	Neonatal myoblast cells		Mass spectrometry	NOTCH2	Homo sapiens	Microvesicles/Nanovesicles	Yes
+Q04721	23161513	ExoCarta	Colorectal cancer cells	Differential centrifugation|Filtration	Mass spectrometry	NOTCH2	Homo sapiens		Yes
+Q04721	23161513	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	NOTCH2	Homo sapiens	Exosomes	Yes
+Q04721	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	NOTCH2	Homo sapiens		Yes
+Q04721	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	NOTCH2	Homo sapiens	Exosomes	Yes
+Q04721	23886663	Vesiclepedia	Urine		Mass spectrometry	NOTCH2	Homo sapiens	Exosomes/Microvesicles	Yes
+Q04721	24009881	Vesiclepedia	Colorectal cancer cells		Mass spectrometry	NOTCH2	Homo sapiens	Exosomes/Extracellular vesicles/Microvesicles/Ectosomes	Yes
+Q04721	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	NOTCH2	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+Q04721	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Exosomes	Yes
+Q04721	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+Q04721	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	28881726	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	29127410	Vesiclepedia	Bronchial epithelial cells	Ultrafiltration|Size exclusion chromatography	Mass spectrometry	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	29148239	Vesiclepedia	Umblical cord mesenchymal stem cells	Differential centrifugation|Ultracentrifugation|Sonication|Filtration	Mass spectrometry	NOTCH2	Homo sapiens	Microvesicles	Yes
+Q04721	30006486	Vesiclepedia	Astrocytoma cells	Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	30863515	Vesiclepedia	Lung epithelial cells	Centrifugal ultrafiltration|Size exclusion chromatography	Mass spectrometry	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	33991177	ExoCarta, Vesiclepedia	Gastric cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Large extracellular vesicles; Small extracellular vesicles	Yes
+Q04721	34012515	Vesiclepedia	Melanoma cells	Differential centrifugation|Centrifugal ultrafiltration|Size exclusion chromatography	Mass spectrometry	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	34401050	Vesiclepedia	Liver cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Extracellular vesicles	Yes
+Q04721	34887515	ExoCarta, Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation|OptiPrep density gradient centrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Exomeres; Non-vesicular nanoparticles; Small extracellular vesicles; Supermeres	Yes
+Q04721	35931686	ExoCarta, Vesiclepedia	Chondrocytes	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Small extracellular vesicles	Yes
+Q04721	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH2	Homo sapiens	Exosomes	Yes
+Q2M2I8	22106071	Vesiclepedia	Urine		Mass spectrometry	AAK1	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q2M2I8	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	AAK1	Homo sapiens	Exosomes	Yes
+Q2M2I8	24009886	Vesiclepedia	Endothelial cells		Mass spectrometry	AAK1	Homo sapiens	Exosomes/Extracellular vesicles	Yes
+Q2M2I8	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ ORBITRAP]	AAK1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+Q2M2I8	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ]	AAK1	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+Q2M2I8	33661579	Vesiclepedia	T lymphoblast	Differential centrifugation	Mass spectrometry	AAK1	Homo sapiens	Apoptotic bodies	Yes
+Q2M2I8	34887515	Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	AAK1	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+Q2M2I8	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	AAK1	Homo sapiens	Extracellular vesicles	Yes
+Q2M2I8	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	AAK1	Homo sapiens	Extracellular vesicles	Yes
+Q2M2I8	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	AAK1	Homo sapiens	Extracellular vesicles	Yes
+Q2M2I8	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	AAK1	Homo sapiens	Extracellular vesicles	Yes
+Q2M2I8	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	AAK1	Homo sapiens	Exosomes	Yes
+Q5S007	19056867	ExoCarta, Vesiclepedia	Urine	Differential centrifugation	Mass spectrometry	LRRK2	Homo sapiens	Exosomes	Yes
+Q5S007	22106071	Vesiclepedia	Urine		Mass spectrometry	LRRK2	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q5S007	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	LRRK2	Homo sapiens	Exosomes	Yes
+Q5S007	23082778	Vesiclepedia	Urine		Mass spectrometry	LRRK2	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q5S007	23818640	Vesiclepedia	B cells		Mass spectrometry	LRRK2	Homo sapiens	Exosomes/Microvesicles/Oncosomes/Microparticles	Yes
+Q5S007	25471207	Vesiclepedia	Urine	Differential centrifugation|Hydrostatic filtration dialysis|Ultrafiltration	Mass spectrometry	LRRK2	Homo sapiens	Exosomes	Yes
+Q5S007	25944692	ExoCarta	Neuroblastoma cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry	LRRK2	Homo sapiens		Yes
+Q5S007	26148937	Vesiclepedia	Cholangiocytes	Differential centrifugation|Ultracentrifugation|Filtration	Mass spectrometry	LRRK2	Homo sapiens	Exosomes	Yes
+Q5S007	26858453	Vesiclepedia	Dendritic cells	Differential centrifugation|Ultracentrifugation|OptiPrep density gradient	Mass spectrometry [LTQ]	LRRK2	Homo sapiens	Exosomes; Extracellular vesicles; Microvesicles	Yes
+Q5S007	29188495	Vesiclepedia	Cerebrospinal fluid	Differential centrifugation|Ultracentrifugation|Sonication|Filtration	Mass spectrometry	LRRK2	Homo sapiens	Extracellular vesicles	Yes
+Q5S007	29988836	Vesiclepedia	Urine	Filtration|Size exclusion chromatography	Mass spectrometry	LRRK2	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q8IZR5	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CMTM4	Homo sapiens	Extracellular vesicles	Yes
+Q96SN7	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	ORAI2	Homo sapiens	Exosomes	Yes
+Q99466	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	NOTCH4	Homo sapiens	Exosomes	Yes
+Q99466	34887515	Vesiclepedia	Breast cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	NOTCH4	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+Q99466	34887515	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Centrifugal ultrafiltration|Ultracentrifugation	Mass spectrometry	NOTCH4	Homo sapiens	Exomeres; Small extracellular vesicles; Supermeres	Yes
+Q9H2X6	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	HIPK2	Homo sapiens	Exosomes	Yes
+Q9HCP0	22106071	Vesiclepedia	Urine		Mass spectrometry	CSNK1G1	Homo sapiens	Exosomes/Membrane vesicles	Yes
+Q9HCP0	23333927	ExoCarta	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation|Sucrose density gradient	Mass spectrometry	CSNK1G1	Homo sapiens		Yes
+Q9HCP0	23333927	Vesiclepedia	Ovarian cancer cells 		Mass spectrometry	CSNK1G1	Homo sapiens	Exosomes	Yes
+Q9HCP0	26378940	Vesiclepedia	Breast cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	28842968	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles; Microvesicles	Yes
+Q9HCP0	30006486	Vesiclepedia	Astrocytoma cells	Filtration|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	CSNK1G1	Homo sapiens	Extracellular vesicles	Yes
+Q9HCP0	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CSNK1G1	Homo sapiens	Exosomes	Yes
+Q9NPI6	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	DCP1A	Homo sapiens	Exosomes	Yes
+Q9UM47	22808001	Vesiclepedia	Serum	Filtration|ExoQuick	Mass spectrometry	NOTCH3	Homo sapiens	Exosomes	Yes
+Q9UM47	23861904	Vesiclepedia	Placental mesenchymal stem cells	Differential centrifugation|Ultracentrifugation|Ultrafiltration|Density gradient centrifugation	Mass spectrometry	NOTCH3	Homo sapiens	Exosomes	Yes
+Q9UM47	24434149	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Ultracentrifugation	Mass spectrometry	NOTCH3	Homo sapiens	Exosomes	Yes
+Q9UM47	24976626	Vesiclepedia	Renal proximal tubule cells	Differential centrifugation|Ultracentrifugation|Immunoaffinity	Mass spectrometry	NOTCH3	Homo sapiens	Exosomes	Yes
+Q9UM47	27894104	Vesiclepedia	Brain cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Breast cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Colorectal cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Kidney cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Leukemia cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Lung cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Melanoma cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Ovarian cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	27894104	Vesiclepedia	Prostate cancer cells	Differential centrifugation|Polymer-based precipitation|Ultracentrifugation	Mass spectrometry [LTQ]	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	35656858	Vesiclepedia	Pancreatic cancer cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	35656858	Vesiclepedia	Pancreatic cancer cells	EVtrap	Mass spectrometry	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	35656858	Vesiclepedia	Pancreatic duct epithelial cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	35656858	Vesiclepedia	Pancreatic duct epithelial cells	EVtrap	Mass spectrometry	NOTCH3	Homo sapiens	Extracellular vesicles	Yes
+Q9UM47	36408942	ExoCarta, Vesiclepedia	Mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH3	Homo sapiens	Exosomes	Yes
+P02649	19327352	ExoCarta	Serum	Differential centrifugation|Sucrose density gradient	Mass spectrometry	APOE	Bos taurus		No (non-human)
+P02649	19327352	Vesiclepedia	Serum		Mass spectrometry	APOE	Bos taurus	Exosomes	No (non-human)
+P02649	22046311	Vesiclepedia	Plasma	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Mus musculus	Exosomes	No (non-human)
+P02649	22129587	Vesiclepedia	Bovine milk		Mass spectrometry	APOE	Bos taurus	Exosomes/Membrane vesicles	No (non-human)
+P02649	23459212	Vesiclepedia	Bovine milk		Mass spectrometry	APOE	Bos taurus	Exosomes	No (non-human)
+P02649	23459212	ExoCarta	Milk	Differential centrifugation|Ultracentrifugation|Filtration|Sucrose density gradient|FACS	Mass spectrometry	APOE	Bos taurus		No (non-human)
+P02649	26047123	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation|Filtration	Mass spectrometry	APOE	Bos taurus	Extracellular vesicles	No (non-human)
+P02649	28725021	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	APOE	Bos taurus	Exosomes	No (non-human)
+P02649	34168137	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation	Mass spectrometry	APOE	Bos taurus	Extracellular vesicles	No (non-human)
+P02649	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APOE	Rattus norvegicus	Exosomes	No (non-human)
+P05067	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	APP	Rattus norvegicus	Exosomes	No (non-human)
+P35222	22129587	Vesiclepedia	Bovine milk		Mass spectrometry	CTNNB1	Bos taurus	Exosomes/Membrane vesicles	No (non-human)
+P35222	24392111	Vesiclepedia	Murine myoblast	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Mus musculus	Extracellular vesicles	No (non-human)
+P35222	24392111	Vesiclepedia	Murine myotubues	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Mus musculus	Extracellular vesicles	No (non-human)
+P35222	28725021	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CTNNB1	Bos taurus	Exosomes	No (non-human)
+P35222	34168137	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CTNNB1	Bos taurus	Extracellular vesicles	No (non-human)
+P35222	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CTNNB1	Rattus norvegicus	Exosomes	No (non-human)
+P35568	23459212	Vesiclepedia	Bovine milk		Mass spectrometry	IRS1	Bos taurus	Exosomes	No (non-human)
+P35568	23459212	ExoCarta	Milk	Differential centrifugation|Ultracentrifugation|Filtration|Sucrose density gradient|FACS	Mass spectrometry	IRS1	Bos taurus		No (non-human)
+P35568	28725021	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	IRS1	Bos taurus	Exosomes	No (non-human)
+P45973	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CBX5	Rattus norvegicus	Exosomes	No (non-human)
+P46109	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CRKL	Rattus norvegicus	Exosomes	No (non-human)
+P49768	22129587	Vesiclepedia	Bovine milk		Mass spectrometry	PSEN1	Bos taurus	Exosomes/Membrane vesicles	No (non-human)
+P49768	23459212	Vesiclepedia	Bovine milk		Mass spectrometry	PSEN1	Bos taurus	Exosomes	No (non-human)
+P49768	23459212	ExoCarta	Milk	Differential centrifugation|Ultracentrifugation|Filtration|Sucrose density gradient|FACS	Mass spectrometry	PSEN1	Bos taurus		No (non-human)
+P49768	28725021	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	PSEN1	Bos taurus	Exosomes	No (non-human)
+P49768	34168137	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation	Mass spectrometry	PSEN1	Bos taurus	Extracellular vesicles	No (non-human)
+P49768	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	PSEN1	Rattus norvegicus	Exosomes	No (non-human)
+P49810	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	PSEN2	Rattus norvegicus	Exosomes	No (non-human)
+Q00534	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CDK6	Rattus norvegicus	Exosomes	No (non-human)
+Q04721	23459212	Vesiclepedia	Bovine milk		Mass spectrometry	NOTCH2	Bos taurus	Exosomes	No (non-human)
+Q04721	23459212	ExoCarta	Milk	Differential centrifugation|Ultracentrifugation|Filtration|Sucrose density gradient|FACS	Mass spectrometry	NOTCH2	Bos taurus		No (non-human)
+Q04721	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH2	Rattus norvegicus	Exosomes	No (non-human)
+Q2M2I8	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	AAK1	Rattus norvegicus	Exosomes	No (non-human)
+Q9HCP0	22129587	Vesiclepedia	Bovine milk		Mass spectrometry	CSNK1G1	Bos taurus	Exosomes/Membrane vesicles	No (non-human)
+Q9HCP0	23459212	Vesiclepedia	Bovine milk		Mass spectrometry	CSNK1G1	Bos taurus	Exosomes	No (non-human)
+Q9HCP0	23459212	ExoCarta	Milk	Differential centrifugation|Ultracentrifugation|Filtration|Sucrose density gradient|FACS	Mass spectrometry	CSNK1G1	Bos taurus		No (non-human)
+Q9HCP0	28725021	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation|Density gradient centrifugation	Mass spectrometry	CSNK1G1	Bos taurus	Exosomes	No (non-human)
+Q9HCP0	34168137	Vesiclepedia	Bovine milk	Differential centrifugation|Ultracentrifugation	Mass spectrometry	CSNK1G1	Bos taurus	Extracellular vesicles	No (non-human)
+Q9HCP0	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	CSNK1G1	Rattus norvegicus	Exosomes	No (non-human)
+Q9NPI6	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	DCP1A	Rattus norvegicus	Exosomes	No (non-human)
+Q9UM47	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	NOTCH3	Rattus norvegicus	Exosomes	No (non-human)
+Q9Y2U5	36408942	ExoCarta, Vesiclepedia	Bone marrow mesenchymal stem cells	Differential centrifugation|Filtration|Ultracentrifugation	Mass spectrometry	MAP3K2	Rattus norvegicus	Exosomes	No (non-human)

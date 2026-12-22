@@ -1,0 +1,20 @@
+{
+ "index_pmid": "19056867",
+ "submitted": 1016,
+ "resolved": 1012,
+ "unmatched": 4,
+ "unmatched_identifiers": [
+  "Q68DN1",
+  "Q86V81",
+  "Q96FN5",
+  "Q9P1Z9"
+ ],
+ "resolved_with_prior_ev_record": 952,
+ "prior_evidence_rows": 50750,
+ "median_prior_pmids_per_resolved_input": 22.0,
+ "rows_truncated": false,
+ "interactive_graph_limit": 25,
+ "graph_batches_needed_for_full_list": 41,
+ "evidence_rows_of_index_publication_withheld": 1008,
+ "resolved_with_prior_urine_record": 873
+}

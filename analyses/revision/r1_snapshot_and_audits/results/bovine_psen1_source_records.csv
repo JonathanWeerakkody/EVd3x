@@ -1,0 +1,8 @@
+CONTENT ID,CONTENT TYPE,ENTREZ GENE ID,GENE SYMBOL,SPECIES_cargo,EXPERIMENT ID,METHODS,PUBMED ID,SPECIES_experiment,SAMPLE,VESICLE TYPE
+68206,protein,282705,PSEN1,Bos taurus,439,Mass spectrometry,22129587,Bos taurus,Bovine milk,Exosomes/Membrane vesicles
+91852,protein,282705,PSEN1,Bos taurus,503,Mass spectrometry,23459212,Bos taurus,Bovine milk,Exosomes
+474937,protein,282705,PSEN1,Bos taurus,1046,Mass spectrometry,28725021,Bos taurus,Bovine milk,Exosomes
+474938,protein,282705,PSEN1,Bos taurus,1047,Mass spectrometry,28725021,Bos taurus,Bovine milk,Exosomes
+474939,protein,282705,PSEN1,Bos taurus,1048,Mass spectrometry,28725021,Bos taurus,Bovine milk,Exosomes
+571658,protein,282705,PSEN1,Bos taurus,2815,Mass spectrometry,34168137,Bos taurus,Bovine milk,Extracellular vesicles
+575208,protein,282705,PSEN1,Bos taurus,2822,Mass spectrometry,34168137,Bos taurus,Bovine milk,Extracellular vesicles
